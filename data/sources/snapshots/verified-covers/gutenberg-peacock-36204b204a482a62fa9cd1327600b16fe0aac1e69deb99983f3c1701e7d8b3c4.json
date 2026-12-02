@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "provider": "GUTENBERG",
+  "generatedAt": "2026-11-13T17:10:37.673720+00:00",
+  "metadataLicense": "Public domain catalog metadata (Project Gutenberg robot access policy).",
+  "records": [
+    {
+      "externalId": "1342",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/1342",
+      "title": "Pride and Prejudice",
+      "authors": [
+        {
+          "name": "Austen, Jane",
+          "birthYear": 1775,
+          "deathYear": 1817
+        }
+      ],
+      "languageCode": "en",
+      "publicationYear": null,
+      "description": "",
+      "subjects": [
+        "England -- Fiction",
+        "Young women -- Fiction",
+        "Love stories",
+        "Sisters -- Fiction",
+        "Domestic fiction",
+        "Courtship -- Fiction",
+        "Social classes -- Fiction"
+      ],
+      "genres": [
+        {
+          "slug": "fiction",
+          "name": "Көркем әдебиет",
+          "nameRu": "Художественная литература",
+          "nameEn": "Fiction"
+        },
+        {
+          "slug": "classics",
+          "name": "Әлем классикасы",
+          "nameRu": "Мировая классика",
+          "nameEn": "World classics"
+        },
+        {
+          "slug": "romance",
+          "name": "Махаббат романдары",
+          "nameRu": "Любовные романы",
+          "nameEn": "Romance"
+        }
+      ],
+      "canonicalKey": "abdccafd0f369134c1896cb92fc7aeddad8d94954cdeb46a17ce4bd7fa8b3fd9",
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "1894 Peacock cover design by Hugh Thomson, public domain in jurisdictions with a life plus 70 years term. Exact EPUB image retained.",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pp1894-000-00.jpg",
+        "jurisdiction": "Kazakhstan; expired copyright term for the 1894 cover artwork",
+        "evidenceUrl": "https://janeaustens.house/object/peacock-edition-of-pride-and-prejudice/",
+        "notes": "Original English work, not a new translation. Author dates verified in the official catalog: Austen, Jane (1775-1817). Original package and its license retained byte-for-byte. KZ term reference: https://www.wipo.int/wipolex/ru/legislation/details/19294. No worldwide public-domain claim. Source license reviewed; PDF #21076 license is reproduced on its original first pages.",
+        "checkedAt": "2026-11-13T17:10:37.673720+00:00"
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://www.gutenberg.org/ebooks/1342.epub3.images",
+          "sha256": "fd519471687295a8b2492d9e413bc24bee21ade9808d8af29899a16e8599064e",
+          "mimeType": "application/epub+zip",
+          "contentFile": "gutenberg/pg1342.epub"
+        }
+      ],
+      "rawMetadata": {
+        "Text#": "1342",
+        "Type": "Text",
+        "Issued": "1998-06-01",
+        "Title": "Pride and Prejudice",
+        "Language": "en",
+        "Authors": "Austen, Jane, 1775-1817",
+        "Subjects": "England -- Fiction; Young women -- Fiction; Love stories; Sisters -- Fiction; Domestic fiction; Courtship -- Fiction; Social classes -- Fiction",
+        "LoCC": "PR",
+        "Bookshelves": "Best Books Ever Listings; Harvard Classics; Category: Romance; Category: Novels; Category: Classics of Literature; Category: British Literature",
+        "fullBookValidation": {
+          "editionSource": "PROJECT_GUTENBERG",
+          "packagePath": "OEBPS/content.opf",
+          "reviewedCoverSha256": "a34ea3643b23209f1749ced8af76c398acab13d295880fc58710849e507e91b8",
+          "contributorsReviewed": [
+            {
+              "name": "Hugh Thomson",
+              "deathYear": 1920,
+              "roles": [
+                "art",
+                "ill"
+              ],
+              "evidenceUrl": "https://janeaustens.house/object/peacock-edition-of-pride-and-prejudice/",
+              "lifeSourceUrl": "https://commons.wikimedia.org/wiki/File:Pp1894-000-00.jpg",
+              "lifeSourceSha256": "5e348141bf3879634e0acb5a3cb20743ee9c5dc730d3b2c8e17b21b8f9d370f7"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

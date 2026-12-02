@@ -1,0 +1,1007 @@
+{
+  "checkedAt": "2026-12-01T22:16:33.848Z",
+  "apply": true,
+  "verified": 25,
+  "records": [
+    {
+      "bookId": "d338eb8a-4c08-47ce-9a6c-a0720d7ee3ac",
+      "title": "Sir Nigel",
+      "provider": "GUTENBERG",
+      "externalId": "2845",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "4dbefddc63d694b31751d1a2db283b808bd5a24f0311510511951d406765acae",
+      "bookFileId": "18c4ac08-8b76-4622-969b-a7a960e2fb47",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "ed64262c44c45cd84d8e5121056b5bb5a36089808e8c043f096a0483721c3e9f",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 459639,
+      "publicUrl": "/verified-covers/ed64262c44c45cd84d8e5121056b5bb5a36089808e8c043f096a0483721c3e9f.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "N. C. Wyeth",
+          "deathYear": 1945,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/N._C._Wyeth",
+          "wikidataEntity": "Q983349",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=N._C._Wyeth&props=claims&format=json",
+          "lifeSourceSha256": "8d5183acbbc75571023bf79a53f25d679bca34e42ec3e47bfeb02a20fac13bf9",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:32.735Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "00832bc2-d35e-4a61-964e-770ae1baa434",
+      "title": "The White Company",
+      "provider": "GUTENBERG",
+      "externalId": "903",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-white-company",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "033464d977902fa6f1b8adb6b3c39627c6238e68b4f47e22c56f06db48b70e4f",
+      "bookFileId": "67bd9096-f0a9-4c88-a4e7-222bc27c771f",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "10247f3caecba3137cda129aecd8dad9688d0019808f4fe8c07d76c2d94de672",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 291069,
+      "publicUrl": "/verified-covers/10247f3caecba3137cda129aecd8dad9688d0019808f4fe8c07d76c2d94de672.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "N. C. Wyeth",
+          "deathYear": 1945,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/N._C._Wyeth",
+          "wikidataEntity": "Q983349",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=N._C._Wyeth&props=claims&format=json",
+          "lifeSourceSha256": "8d5183acbbc75571023bf79a53f25d679bca34e42ec3e47bfeb02a20fac13bf9",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:32.794Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "cd070ac8-abd4-461c-9395-3a5b90b3a2fd",
+      "title": "The Way We Live Now",
+      "provider": "GUTENBERG",
+      "externalId": "5231",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/anthony-trollope/the-way-we-live-now",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "973fa1de7f303a5bee9615e48353ce4b65cc5c1a2135941b1a4f77d39427ae67",
+      "bookFileId": "99584618-6101-44a7-b7f5-740b796bb5a8",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "62b47bd36a8352c17d96675e9f1fdb76b6a44f2de08a012b6bf043b67f859a1b",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 183960,
+      "publicUrl": "/verified-covers/62b47bd36a8352c17d96675e9f1fdb76b6a44f2de08a012b6bf043b67f859a1b.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Jan Van Beers",
+          "deathYear": 1927,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Jan_van_Beers_(artist)",
+          "wikidataEntity": "Q1682309",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Jan_van_Beers_%28artist%29&props=claims&format=json",
+          "lifeSourceSha256": "041a4b9efb49fa213a8073faec2ccdbed12446defbd0e80040c4194110d1c970",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:32.842Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "d8ecc2e4-a046-4140-a6e5-ff31cad8fdc1",
+      "title": "Can You Forgive Her?",
+      "provider": "GUTENBERG",
+      "externalId": "19500",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/anthony-trollope/can-you-forgive-her",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "dc28ac695086db538fb9c866e72febf0726a73cd32ffaadb337a3c656aab9b6c",
+      "bookFileId": "cbce095c-5eee-40ce-a982-9a4a8fb70325",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "c7b8bb4d753642dc9aa0e51d28e7fe90703fe60e3b21d5b9b446173a35d40665",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 194695,
+      "publicUrl": "/verified-covers/c7b8bb4d753642dc9aa0e51d28e7fe90703fe60e3b21d5b9b446173a35d40665.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "John Singer Sargent",
+          "deathYear": 1925,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/John_Singer_Sargent",
+          "wikidataEntity": "Q155626",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=John_Singer_Sargent&props=claims&format=json",
+          "lifeSourceSha256": "20b0d4d070c4a870a9b194bb9102ac17713c6204d0bf047f384442a6225235d9",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:32.882Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "e3ab32ac-69cf-480a-ad46-a99add3f7065",
+      "title": "Phineas Finn The Irish Member",
+      "provider": "GUTENBERG",
+      "externalId": "18000",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/anthony-trollope/phineas-finn",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "0bb4445325f6aef249d9711ac127ecf50e1db5e65fdaed03f6d3359d7d7ca69f",
+      "bookFileId": "1c0dba71-5975-4a2e-84cb-73943b35530f",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "c17d161bfc43ba970e807844ce37deb14acadcf7bbef35ff00e60044f5d95652",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 279353,
+      "publicUrl": "/verified-covers/c17d161bfc43ba970e807844ce37deb14acadcf7bbef35ff00e60044f5d95652.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Edwin Edwards",
+          "deathYear": 1879,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Edwin_Edwards_(artist)",
+          "wikidataEntity": "Q5346384",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Edwin_Edwards_%28artist%29&props=claims&format=json",
+          "lifeSourceSha256": "0f31bf5dfa98fa424adb50bda97cbf37c6d72b61b99ee9f6437f67adaa88d4f0",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:32.921Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "0ac2498d-a85c-4b3e-91dd-cae637e24a99",
+      "title": "The Eustace Diamonds",
+      "provider": "GUTENBERG",
+      "externalId": "7381",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/anthony-trollope/the-eustace-diamonds",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "c54e4ee72803cf03bf5d8625a83599359d9957b0a59242d10a531497a49907d9",
+      "bookFileId": "523a7df5-d9a6-4b27-a38a-532d6e3ed9d3",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "a43e6fa55874935a79d510112053c9ba35046d79f51af8affe6766a6f4abbb21",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 264052,
+      "publicUrl": "/verified-covers/a43e6fa55874935a79d510112053c9ba35046d79f51af8affe6766a6f4abbb21.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "William McGregor Paxton",
+          "deathYear": 1941,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/William_McGregor_Paxton",
+          "wikidataEntity": "Q2052021",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=William_McGregor_Paxton&props=claims&format=json",
+          "lifeSourceSha256": "ce5b32ce3c2da6d0a976c7a58c1c4bacfbce84066845fb4ff0092955169e5ee8",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:32.963Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "770a1af6-2539-49d4-8aaf-258bf2a266b4",
+      "title": "Phineas Redux",
+      "provider": "GUTENBERG",
+      "externalId": "18640",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/anthony-trollope/phineas-redux",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "fb96c685645dbf84349f4aa908a94bb4593dd60af03c949bcd0bffddca0cdee0",
+      "bookFileId": "a40a3129-f271-4992-bd92-4725a0877c52",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "c02c8bb04e52f2eb218a30c88bbe213d373946679377d71c92c9cd8410b03b7e",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 434936,
+      "publicUrl": "/verified-covers/c02c8bb04e52f2eb218a30c88bbe213d373946679377d71c92c9cd8410b03b7e.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Camille Pissarro",
+          "deathYear": 1903,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+          "wikidataEntity": "Q134741",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Camille_Pissarro&props=claims&format=json",
+          "lifeSourceSha256": "f95139b513544e1ea08932aaa8947ba38e5cd449ecdfcd8d92978c86026f6364",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.015Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "c9a8369f-d209-421c-9f9d-6d583a6d08af",
+      "title": "The Prime Minister",
+      "provider": "GUTENBERG",
+      "externalId": "2158",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/anthony-trollope/the-prime-minister",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "162f9ed8f4cdb71672272f7c1a4ce87bd02f678d055ad25cb31aa41b194dc9fc",
+      "bookFileId": "5c5e22a4-e491-464e-873c-35388d63337f",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "83f913a05ef395cafb6597102910948ac12064db12c433750fb0f22ddd29a3c6",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 497743,
+      "publicUrl": "/verified-covers/83f913a05ef395cafb6597102910948ac12064db12c433750fb0f22ddd29a3c6.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Adolph Menzel",
+          "deathYear": 1905,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Adolph_Menzel",
+          "wikidataEntity": "Q164961",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Adolph_Menzel&props=claims&format=json",
+          "lifeSourceSha256": "06855b8501cd2a6daa9bd6daf0fd61637b372e092a08d168fd0263cdfb9f1fcc",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.079Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "5be7f9d5-d2b2-49f2-9c38-79378a645a57",
+      "title": "The Duke's Children",
+      "provider": "GUTENBERG",
+      "externalId": "3622",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/anthony-trollope/the-dukes-children",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "ac54a394bf357de88f38ea80d68ab0b3456430333feb7fa13209acc05eb73a04",
+      "bookFileId": "5d427d54-5dc6-4d38-9492-2d593eca9d55",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "023ebff78ed7d221acd61ed4d936d0fde617922c426c2048c02c248d720ba531",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 309770,
+      "publicUrl": "/verified-covers/023ebff78ed7d221acd61ed4d936d0fde617922c426c2048c02c248d720ba531.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Florence Carlyle",
+          "deathYear": 1923,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Florence_Carlyle",
+          "wikidataEntity": "Q5460580",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Florence_Carlyle&props=claims&format=json",
+          "lifeSourceSha256": "1b4e39ab68a5dad7df6d19d20426985420374dc51e4b8b871a7e6594367900dd",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.149Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "72618b82-4b2f-40d1-b1e2-6b1b80c7b9a6",
+      "title": "The Law and the Lady",
+      "provider": "GUTENBERG",
+      "externalId": "1622",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/wilkie-collins/the-law-and-the-lady",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "332f29d196f8830b41090baa622b403e95df54e144b0863916fa95e51514a72b",
+      "bookFileId": "1cda5496-6523-464f-ae8a-5a7c56759698",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "e3741e686b83d1f41abd5f698f816c6d7edc1f653460c33a19938f3545c77575",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 438490,
+      "publicUrl": "/verified-covers/e3741e686b83d1f41abd5f698f816c6d7edc1f653460c33a19938f3545c77575.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Edvard Munch",
+          "deathYear": 1944,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Edvard_Munch",
+          "wikidataEntity": "Q41406",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Edvard_Munch&props=claims&format=json",
+          "lifeSourceSha256": "d1cd84931999b78eb8c0bc68fad4bf326f1472e199e68a60afc69a0373c381e5",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.199Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "34ff5162-5306-4b55-b8fc-d1ea572b5a5c",
+      "title": "Man and Wife",
+      "provider": "GUTENBERG",
+      "externalId": "1586",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/wilkie-collins/man-and-wife",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "617df1c5574a24c54e6195a92a6455136841f1aa7310d29b1d410e9a9812370c",
+      "bookFileId": "0fdb7748-331a-4e85-af19-df1e78a2efe7",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "e0334d2fc01c3e5d2a880ac3b01a1ada6bf8319322c295dedf0eb4f8c3568caa",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 361451,
+      "publicUrl": "/verified-covers/e0334d2fc01c3e5d2a880ac3b01a1ada6bf8319322c295dedf0eb4f8c3568caa.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "John Collier",
+          "deathYear": 1934,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/John_Collier_(painter)",
+          "wikidataEntity": "Q453972",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=John_Collier_%28painter%29&props=claims&format=json",
+          "lifeSourceSha256": "b0e84ad38745cec07c34db6f88df0cd93b58334d7b4b697e8876bec0799ce0fa",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.240Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "21b527ef-7dfb-497f-8456-0aa48eae011f",
+      "title": "Vanity Fair",
+      "provider": "GUTENBERG",
+      "externalId": "599",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/william-makepeace-thackeray/vanity-fair",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "fe9fe53e897424d6c2d26812fe05c2c3494c5627dd87d75dc353f204e0098c55",
+      "bookFileId": "36d04126-19bc-48d9-bfcb-78bbab88d84a",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "38093dddad92a99654f0f73f4d9249b31a39f8d849c836665463b251d6b6f2fa",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 324057,
+      "publicUrl": "/verified-covers/38093dddad92a99654f0f73f4d9249b31a39f8d849c836665463b251d6b6f2fa.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "James Tissot",
+          "deathYear": 1902,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/James_Tissot",
+          "wikidataEntity": "Q381248",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=James_Tissot&props=claims&format=json",
+          "lifeSourceSha256": "dcdef1303942b340af70b94e5cfe6c4f6b17c8a63d896b0c19028b5e84a381a9",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.279Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "eac0884e-0d64-4a33-97a7-be32a4cad719",
+      "title": "The History of Henry Esmond, Esq., a Colonel in the Service of Her Majesty Queen Anne",
+      "provider": "GUTENBERG",
+      "externalId": "2511",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/william-makepeace-thackeray/the-history-of-henry-esmond",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "3171d9c30db8cc400a0c074088bf01e5576127dfd3a888baac3afe2209a9face",
+      "bookFileId": "936bf00e-5c0c-44a0-8a67-217c6b11431d",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "f2afe409d2fe96c14e460935046a431fbcfd408c7be1349d0403fbe4a9470dd6",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 332642,
+      "publicUrl": "/verified-covers/f2afe409d2fe96c14e460935046a431fbcfd408c7be1349d0403fbe4a9470dd6.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Augustus Leopold Egg",
+          "deathYear": 1863,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Augustus_Leopold_Egg",
+          "wikidataEntity": "Q2578242",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Augustus_Leopold_Egg&props=claims&format=json",
+          "lifeSourceSha256": "fb45fdf532e311b603a1d1351fac21b5a18960ff09f46e83dc24f09b4421a625",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.313Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "6db66e71-7234-4b24-9a4b-1c04f6598763",
+      "title": "The Sowers",
+      "provider": "GUTENBERG",
+      "externalId": "10132",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/henry-seton-merriman/the-sowers",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "01335e4cb7883a1c6b508a4a4c357f2678418c65983f38ce3a89f3cf054ade22",
+      "bookFileId": "96413702-84d9-4b0d-88f6-2c088ec7a2a8",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "d9ac62edd8915ced06f25237c378012b3fa3914c3d77b8672bf95332c0844b81",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 244211,
+      "publicUrl": "/verified-covers/d9ac62edd8915ced06f25237c378012b3fa3914c3d77b8672bf95332c0844b81.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Ilya Repin",
+          "deathYear": 1930,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Ilya_Repin",
+          "wikidataEntity": "Q172911",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Ilya_Repin&props=claims&format=json",
+          "lifeSourceSha256": "89ffa21c75c2a69f17793974cebd21481dba07585b17bd741802d2386a13fb26",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.351Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "50a7df02-3de5-40e2-a804-bb99b64404f5",
+      "title": "The Vultures",
+      "provider": "GUTENBERG",
+      "externalId": "3805",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/henry-seton-merriman/the-vultures",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "5df144b14b19107d3b0debb2c808d7885428bf9d9fae6a27991c1c485fb7513a",
+      "bookFileId": "e4d2760a-84d1-4f51-b5eb-964834e90521",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "1ec32046367f7583ca32c8d6f0ae205fd89174a2e3bd90dcf07aad22e976ef57",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 311438,
+      "publicUrl": "/verified-covers/1ec32046367f7583ca32c8d6f0ae205fd89174a2e3bd90dcf07aad22e976ef57.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Eva Gonzalès",
+          "deathYear": 1883,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Eva_Gonzal%C3%A8s",
+          "wikidataEntity": "Q464300",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Eva_Gonzal%C3%A8s&props=claims&format=json",
+          "lifeSourceSha256": "d66d7a0fca4205639d87fc7800539c4befa8906d38b68fdc4a26cc4c203ceac8",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.389Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "c6edecff-bc29-4de1-9beb-3fe0d67d9d39",
+      "title": "With Edged Tools",
+      "provider": "GUTENBERG",
+      "externalId": "8939",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "018ecc01e93a46fb6fa2a59e321cc377d67932ae45a59cacc9c9a78a441f4d29",
+      "bookFileId": "f6cdeda2-a701-4d17-92c2-4cd0a1a4c295",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "7a1346cef61e59da3cf17309c4a1f67c6dfd4a6d0c2affdcc0a3fcf937dee561",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 476118,
+      "publicUrl": "/verified-covers/7a1346cef61e59da3cf17309c4a1f67c6dfd4a6d0c2affdcc0a3fcf937dee561.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Akseli Gallen-Kallela",
+          "deathYear": 1931,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Akseli_Gallen-Kallela",
+          "wikidataEntity": "Q170068",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Akseli_Gallen-Kallela&props=claims&format=json",
+          "lifeSourceSha256": "ae11a5fbd0e86ab7fea955f9c07f087e0c711ddd6c029b0f192dd2e45984d7d4",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.422Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "01ea4c40-a7b6-4925-a65b-e26f7eac92f9",
+      "title": "A pair of blue eyes",
+      "provider": "GUTENBERG",
+      "externalId": "224",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/thomas-hardy/a-pair-of-blue-eyes",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "c7f8ef43e7dcc95fd4742ca3f5e532c8deaeaa207734e29f1c47e807bac3ec87",
+      "bookFileId": "b6704957-5b3f-4986-8e04-d0084fe9f6ef",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "1203bf82951edae7faba9199b78e4c8fe295e1c6ebdfe5537b7c090e36ba3c86",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 353229,
+      "publicUrl": "/verified-covers/1203bf82951edae7faba9199b78e4c8fe295e1c6ebdfe5537b7c090e36ba3c86.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Constant Mayer",
+          "deathYear": 1911,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Constant_Mayer",
+          "wikidataEntity": "Q4274792",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Constant_Mayer&props=claims&format=json",
+          "lifeSourceSha256": "2e2040a2fa03d4f10d4ebf3b85020349e82dd41d14b1005d280d4141fb89e2cb",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.454Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "67c4eba7-e136-4db1-ae47-ea0ed23c90d9",
+      "title": "The Woodlanders",
+      "provider": "GUTENBERG",
+      "externalId": "482",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/thomas-hardy/the-woodlanders",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "f4dc72a83504961714a2f24a234241da6280589c721573c1014e69ef509a0dc4",
+      "bookFileId": "5340bbd9-0086-49e3-914c-fc7fb3588eed",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "0411495ad5f9e1d07edc7a8910b8ff4fdaa2171574add92e2422ef14d941cc33",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 415345,
+      "publicUrl": "/verified-covers/0411495ad5f9e1d07edc7a8910b8ff4fdaa2171574add92e2422ef14d941cc33.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "John Constable",
+          "deathYear": 1837,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/John_Constable",
+          "wikidataEntity": "Q159297",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=John_Constable&props=claims&format=json",
+          "lifeSourceSha256": "3978f34145a179367f988afdcf1844d9e07004066d106b6a0cb69ac4ab66cc1d",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.483Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "7af3e274-205c-45ff-a6f4-ed15917ea4a0",
+      "title": "The Blithedale Romance",
+      "provider": "GUTENBERG",
+      "externalId": "2081",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/nathaniel-hawthorne/the-blithedale-romance",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "014bc696e7a8623bc6dfb45dc55d148e9c8c085ff78171ad299b653f0c9f0c56",
+      "bookFileId": "1451af3d-b428-4f3a-abfc-6d6aa8a75dc8",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "764e9af6a2fd5b6f9e685222af42bd5769d931b41429e5f99859c14e35bf050d",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 377347,
+      "publicUrl": "/verified-covers/764e9af6a2fd5b6f9e685222af42bd5769d931b41429e5f99859c14e35bf050d.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "William Sidney Mount",
+          "deathYear": 1868,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/William_Sidney_Mount",
+          "wikidataEntity": "Q45431",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=William_Sidney_Mount&props=claims&format=json",
+          "lifeSourceSha256": "add02d03c4fb6548ac521d38f58cc846d270aeaa24865a87786bfa5fb48934ba",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.516Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "f87b6c0f-8512-44a9-a854-62cf690cb384",
+      "title": "Prince Otto, a Romance",
+      "provider": "GUTENBERG",
+      "externalId": "372",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/robert-louis-stevenson/prince-otto",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "5d4b61183c7124154ba85e75591ccdaf9a13358d6f645ff5762506e6212e86e0",
+      "bookFileId": "d07646af-ecdf-4f17-bf1c-5e457f2b59a3",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "2bcfa896c0614bef392a9e69ad0a66b3fcf3738aea6bf0b5f618ab1bcbfde1ac",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 369335,
+      "publicUrl": "/verified-covers/2bcfa896c0614bef392a9e69ad0a66b3fcf3738aea6bf0b5f618ab1bcbfde1ac.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Albert Bierstadt",
+          "deathYear": 1902,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Albert_Bierstadt",
+          "wikidataEntity": "Q77132",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Albert_Bierstadt&props=claims&format=json",
+          "lifeSourceSha256": "64210dc0fde6b45dc1da5a4df789b929063c260820c826f2eb40ce532a775c05",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.547Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "40f2edbc-2225-497e-b3d3-d7ddb0b61815",
+      "title": "David Balfour Being Memoirs Of His Adventures At Home And Abroad, The Second Part: In Which Are Set Forth His Misfortunes Anent The Appin Murder; His Troubles With Lord Advocate Grant; Captivity On The Bass Rock; Journey Into Holland And France; And Singular Relations With James More Drummond Or Macgregor, A Son Of The Notorious Rob Roy, And His Daughter Catriona",
+      "provider": "GUTENBERG",
+      "externalId": "14133",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/robert-louis-stevenson/catriona",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "d8e361d009d5401598d9f206e781853206c0e6e9722aa1a845c28760a6be5b39",
+      "bookFileId": "38351f62-2c5d-4c43-81b7-b8faf447c587",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "152b89239399d36e68c86a4186bf9ce6aaec3fafccbb1921ca6624cb8971f808",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 273167,
+      "publicUrl": "/verified-covers/152b89239399d36e68c86a4186bf9ce6aaec3fafccbb1921ca6624cb8971f808.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "N. C. Wyeth",
+          "deathYear": 1945,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/N._C._Wyeth",
+          "wikidataEntity": "Q983349",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=N._C._Wyeth&props=claims&format=json",
+          "lifeSourceSha256": "8d5183acbbc75571023bf79a53f25d679bca34e42ec3e47bfeb02a20fac13bf9",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.579Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "e17c4f39-cb50-4e85-9f38-57d4b9a6bc0c",
+      "title": "The Last of the Mohicans; A narrative of 1757",
+      "provider": "GUTENBERG",
+      "externalId": "940",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/james-fenimore-cooper/the-last-of-the-mohicans",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "fe0ae555362ca1f2b733edc606e622eb88919b3a6556804416ce806db227b85e",
+      "bookFileId": "6d332df6-6efe-44dd-b2b1-63b5be3c01f0",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "dd2452c80162e13fdf32a59caf469852e0abdb03e35de968fc5fe077b261d5da",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 406481,
+      "publicUrl": "/verified-covers/dd2452c80162e13fdf32a59caf469852e0abdb03e35de968fc5fe077b261d5da.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "N. C. Wyeth",
+          "deathYear": 1945,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/N._C._Wyeth",
+          "wikidataEntity": "Q983349",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=N._C._Wyeth&props=claims&format=json",
+          "lifeSourceSha256": "8d5183acbbc75571023bf79a53f25d679bca34e42ec3e47bfeb02a20fac13bf9",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.611Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "fe183bde-1d52-4002-b76d-83b75e92d335",
+      "title": "Personal Recollections of Joan of Arc — Volume 1",
+      "provider": "GUTENBERG",
+      "externalId": "2874",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/mark-twain/personal-recollections-of-joan-of-arc",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "3a111dabead2be469b3cd9674bd27530886afb5e81dd4fb2023013f446511e66",
+      "bookFileId": "eedc029a-20c0-4d3b-8c50-c0a9e13818f1",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "dbd77713646aca40f7f40623f516a480433fb76a722c5b499375aa2b40f9d8b2",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 341773,
+      "publicUrl": "/verified-covers/dbd77713646aca40f7f40623f516a480433fb76a722c5b499375aa2b40f9d8b2.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Jean-Jacques Scherrer",
+          "deathYear": 1916,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Jean-Jacques_Scherrer",
+          "wikidataEntity": "Q1415196",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Jean-Jacques_Scherrer&props=claims&format=json",
+          "lifeSourceSha256": "6155b5e9bd74c3bddd233d272d3ad19a62847ee7781e6f80421b29cf4e1b613d",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.643Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "d3f5ccfc-7326-434d-9716-5c4acea8ad2d",
+      "title": "The Red Badge of Courage: An Episode of the American Civil War",
+      "provider": "GUTENBERG",
+      "externalId": "73",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/stephen-crane/the-red-badge-of-courage",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "c235d7547648c4b82a3735330d7689878d0018098461c0327a9f5dbbd4e6e9c5",
+      "bookFileId": "14932503-b245-4001-a56d-dd0f66ec61a0",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "b68a40428e37ee712d868973719291d062f39f1203bcdaeb722f2decd2863821",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 504561,
+      "publicUrl": "/verified-covers/b68a40428e37ee712d868973719291d062f39f1203bcdaeb722f2decd2863821.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "Winslow Homer",
+          "deathYear": 1910,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/Winslow_Homer",
+          "wikidataEntity": "Q344838",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Winslow_Homer&props=claims&format=json",
+          "lifeSourceSha256": "83677a85bce17aa9307b079567bb8c529179023f7fde330f0e99fba978df0e0d",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.689Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    },
+    {
+      "bookId": "9bb8c64b-5502-4bbd-8cf8-a6123e374b5c",
+      "title": "Waverley; or, 'Tis sixty years since",
+      "provider": "GUTENBERG",
+      "externalId": "5998",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "STANDARD_EBOOKS",
+      "editionSourceUrl": "https://standardebooks.org/ebooks/walter-scott/waverley",
+      "sourceManifest": "data/sources/snapshots/verified-covers/reading-expansion-9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd.json",
+      "sourceManifestSha256": "9b97c8c67fb28a033befc7a71ce8d8afb4ce68a2eba1f6faa1aaec2d14e975cd",
+      "sourceEpubSha256": "8b4c2d3ba7e1e6b4e151b4a053a6966335f158e9fb6f726cfb9de254a9aa6122",
+      "bookFileId": "2c0e5207-0565-4930-aec9-f88d1aa665b3",
+      "archivePath": "epub/images/cover.jpg",
+      "imageSha256": "3b117277a8ec563f3c0ce4b12ffd362ec99bf7253212dcfbcd9572d96ce799b9",
+      "mimeType": "image/jpeg",
+      "width": 1400,
+      "height": 2100,
+      "bytes": 349654,
+      "publicUrl": "/verified-covers/3b117277a8ec563f3c0ce4b12ffd362ec99bf7253212dcfbcd9572d96ce799b9.jpg",
+      "license": "Original English work and reviewed cover art: expired KZ term; Standard Ebooks contributions CC0 1.0.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "jurisdiction": "Kazakhstan original author/art life+70 review; Standard Ebooks new contributions worldwide CC0; no universal underlying-work PD assertion",
+      "reviewedArtContributors": [
+        {
+          "name": "John Pettie",
+          "deathYear": 1893,
+          "evidenceUrl": "https://en.wikipedia.org/wiki/John_Pettie",
+          "wikidataEntity": "Q3182289",
+          "lifeSourceUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=John_Pettie&props=claims&format=json",
+          "lifeSourceSha256": "3147d12dea17a0b9b9cdd3fa9d872001ff4925df786e8cc03cfde6e1bc63a339",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-01T22:16:33.755Z",
+      "imageBytesUnmodified": true,
+      "note": "Original raster cover from this exact imported Standard Ebooks edition. Source cover layout and original art are retained; not an AI cover, not an unrelated print edition. Rendering uses contain, preserving the whole image."
+    }
+  ]
+}

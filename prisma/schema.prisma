@@ -1,0 +1,412 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+enum Role {
+  USER
+  EDITOR
+  ADMIN
+}
+enum Visibility {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+enum ReadingAvailability {
+  METADATA_ONLY
+  AVAILABLE
+}
+enum BookFormat {
+  EPUB
+  PDF
+}
+enum LibraryStatus {
+  WANT_TO_READ
+  READING
+  COMPLETED
+}
+enum LocationType {
+  EPUB_CFI
+  PDF_PAGE
+}
+enum ReviewStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+enum AccessPolicy {
+  AUTHENTICATED
+  ADMIN_ONLY
+}
+enum RightsStatus {
+  AUTHORIZED
+  UNVERIFIED
+  REVOKED
+}
+enum ImportProvider {
+  GUTENBERG
+  KAZAKH_VERIFIED
+  OPEN_LICENSED
+}
+enum ImportMode {
+  METADATA
+  APPROVED_CONTENT
+}
+enum ImportJobStatus {
+  PENDING
+  RUNNING
+  PAUSED
+  COMPLETED
+  PARTIAL
+  FAILED
+}
+enum ImportItemStatus {
+  PENDING
+  PROCESSING
+  SUCCESS
+  DUPLICATE
+  FAILED
+}
+enum BookRightsStatus {
+  METADATA_ONLY
+  AUTHORIZED
+  REVOKED
+  UNVERIFIED
+}
+model User {
+  id String @id @default(uuid()) @db.Uuid
+  name String?
+  email String @unique
+  emailVerified DateTime?
+  image String?
+  passwordHash String?
+  role Role @default(USER)
+  preferredLocale String @default("kk")
+  theme String @default("dark")
+  readingGoal Int @default(12)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  accounts Account[]
+  sessions Session[]
+  library LibraryEntry[]
+  favorites Favorite[]
+  progress ReadingProgress[]
+  bookmarks Bookmark[]
+  reviews Review[]
+  tokens ActionToken[]
+  audits AuditLog[]
+  imports ImportJob[]
+}
+model Account {
+  id String @id @default(cuid())
+  userId String @db.Uuid
+  type String
+  provider String
+  providerAccountId String
+  refresh_token String? @db.Text
+  access_token String? @db.Text
+  expires_at Int?
+  token_type String?
+  scope String?
+  id_token String? @db.Text
+  session_state String?
+  user User @relation(fields:[userId], references:[id], onDelete:Cascade)
+  @@unique([provider,providerAccountId])
+  @@index([userId])
+}
+model Session {
+  id String @id @default(cuid())
+  sessionToken String @unique
+  userId String @db.Uuid
+  expires DateTime
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  @@index([userId])
+}
+model VerificationToken {
+  identifier String
+  token String @unique
+  expires DateTime
+  @@unique([identifier,token])
+}
+model ActionToken {
+  id String @id @default(uuid()) @db.Uuid
+  tokenHash String @unique
+  purpose String
+  expiresAt DateTime
+  userId String @db.Uuid
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  @@index([userId,purpose])
+}
+model Book {
+  id String @id @default(uuid()) @db.Uuid
+  slug String @unique
+  title String
+  description String @db.Text
+  isbn String? @unique
+  publicationYear Int?
+  publisher String?
+  languageCode String @default("kk")
+  coverUrl String?
+  pageCount Int?
+  visibility Visibility @default(DRAFT)
+  readingAvailability ReadingAvailability @default(METADATA_ONLY)
+  sampleContent Boolean @default(false)
+  importIdentity String? @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  authors BookAuthor[]
+  genres BookGenre[]
+  files BookFile[]
+  library LibraryEntry[]
+  favorites Favorite[]
+  progress ReadingProgress[]
+  bookmarks Bookmark[]
+  reviews Review[]
+  collections CollectionBook[]
+  sources BookSource[]
+  rights BookRights[]
+  @@index([visibility,createdAt])
+  @@index([languageCode,publicationYear])
+  @@index([title])
+}
+model Author {
+  id String @id @default(uuid()) @db.Uuid
+  slug String @unique
+  name String
+  biography String @default("") @db.Text
+  portraitUrl String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  books BookAuthor[]
+}
+model BookAuthor {
+  bookId String @db.Uuid
+  authorId String @db.Uuid
+  sortOrder Int @default(0)
+  book Book @relation(fields:[bookId],references:[id],onDelete:Cascade)
+  author Author @relation(fields:[authorId],references:[id],onDelete:Restrict)
+  @@id([bookId,authorId])
+  @@index([authorId])
+}
+model Genre {
+  id String @id @default(uuid()) @db.Uuid
+  slug String @unique
+  name String
+  nameRu String?
+  nameEn String?
+  description String @default("")
+  books BookGenre[]
+}
+model BookGenre {
+  bookId String @db.Uuid
+  genreId String @db.Uuid
+  book Book @relation(fields:[bookId],references:[id],onDelete:Cascade)
+  genre Genre @relation(fields:[genreId],references:[id],onDelete:Restrict)
+  @@id([bookId,genreId])
+  @@index([genreId])
+}
+model BookFile {
+  id String @id @default(uuid()) @db.Uuid
+  bookId String @db.Uuid
+  format BookFormat
+  storageKey String @unique
+  originalFilename String
+  mimeType String
+  fileSize Int
+  checksum String
+  accessPolicy AccessPolicy @default(AUTHENTICATED)
+  rightsStatus RightsStatus @default(UNVERIFIED)
+  license String?
+  uploadedAt DateTime @default(now())
+  book Book @relation(fields:[bookId],references:[id],onDelete:Cascade)
+  progress ReadingProgress[]
+  bookmarks Bookmark[]
+  rights BookRights?
+  @@index([bookId])
+}
+model BookSource {
+  id String @id @default(uuid()) @db.Uuid
+  bookId String @db.Uuid
+  provider ImportProvider
+  externalId String
+  sourceUrl String
+  metadataLicense String
+  metadataChecksum String
+  rawMetadata Json?
+  fetchedAt DateTime
+  importedAt DateTime @default(now())
+  book Book @relation(fields:[bookId],references:[id],onDelete:Cascade)
+  rights BookRights[]
+  @@unique([provider,externalId])
+  @@index([bookId])
+}
+model BookRights {
+  id String @id @default(uuid()) @db.Uuid
+  bookId String @db.Uuid
+  sourceId String? @db.Uuid
+  bookFileId String? @unique @db.Uuid
+  status BookRightsStatus @default(UNVERIFIED)
+  license String @db.Text
+  licenseUrl String?
+  jurisdiction String
+  evidenceUrl String
+  notes String @default("") @db.Text
+  checkedAt DateTime
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  book Book @relation(fields:[bookId],references:[id],onDelete:Cascade)
+  source BookSource? @relation(fields:[sourceId],references:[id],onDelete:SetNull)
+  bookFile BookFile? @relation(fields:[bookFileId],references:[id],onDelete:Cascade)
+  @@index([bookId,status])
+}
+model ImportJob {
+  id String @id @default(uuid()) @db.Uuid
+  provider ImportProvider
+  mode ImportMode
+  status ImportJobStatus @default(PENDING)
+  requestedLimit Int
+  total Int
+  processedCount Int @default(0)
+  successCount Int @default(0)
+  duplicateCount Int @default(0)
+  failureCount Int @default(0)
+  manifestChecksum String
+  manifestPath String
+  requestedById String? @db.Uuid
+  workerToken String?
+  leaseUntil DateTime?
+  startedAt DateTime?
+  completedAt DateTime?
+  lastError String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  requestedBy User? @relation(fields:[requestedById],references:[id],onDelete:SetNull)
+  items ImportItem[]
+  @@index([status,leaseUntil,createdAt])
+}
+model ImportItem {
+  id String @id @default(uuid()) @db.Uuid
+  jobId String @db.Uuid
+  externalId String
+  ordinal Int
+  status ImportItemStatus @default(PENDING)
+  attempts Int @default(0)
+  bookId String? @db.Uuid
+  errorCode String?
+  errorMessage String?
+  processedAt DateTime?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  job ImportJob @relation(fields:[jobId],references:[id],onDelete:Cascade)
+  @@unique([jobId,externalId])
+  @@index([jobId,status,ordinal])
+}
+model LibraryEntry {
+  id String @id @default(uuid()) @db.Uuid
+  userId String @db.Uuid
+  bookId String @db.Uuid
+  status LibraryStatus @default(WANT_TO_READ)
+  addedAt DateTime @default(now())
+  startedAt DateTime?
+  finishedAt DateTime?
+  updatedAt DateTime @updatedAt
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  book Book @relation(fields:[bookId],references:[id],onDelete:Cascade)
+  @@unique([userId,bookId])
+  @@index([userId,status,updatedAt])
+}
+model Favorite {
+  userId String @db.Uuid
+  bookId String @db.Uuid
+  createdAt DateTime @default(now())
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  book Book @relation(fields:[bookId],references:[id],onDelete:Cascade)
+  @@id([userId,bookId])
+  @@index([bookId])
+}
+model ReadingProgress {
+  id String @id @default(uuid()) @db.Uuid
+  userId String @db.Uuid
+  bookId String @db.Uuid
+  bookFileId String @db.Uuid
+  locationType LocationType
+  epubCfi String?
+  pdfPage Int?
+  pdfPageOffset Float?
+  progressPercent Float @default(0)
+  lastReadAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  book Book @relation(fields:[bookId],references:[id],onDelete:Cascade)
+  bookFile BookFile @relation(fields:[bookFileId],references:[id],onDelete:Cascade)
+  @@unique([userId,bookId])
+  @@index([userId,lastReadAt])
+}
+model Bookmark {
+  id String @id @default(uuid()) @db.Uuid
+  userId String @db.Uuid
+  bookId String @db.Uuid
+  bookFileId String @db.Uuid
+  epubCfi String?
+  pdfPage Int?
+  label String @default("")
+  createdAt DateTime @default(now())
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  book Book @relation(fields:[bookId],references:[id],onDelete:Cascade)
+  bookFile BookFile @relation(fields:[bookFileId],references:[id],onDelete:Cascade)
+  @@index([userId,bookId])
+}
+model Review {
+  id String @id @default(uuid()) @db.Uuid
+  userId String @db.Uuid
+  bookId String @db.Uuid
+  rating Int
+  content String @db.Text
+  status ReviewStatus @default(PENDING)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  book Book @relation(fields:[bookId],references:[id],onDelete:Cascade)
+  @@unique([userId,bookId])
+  @@index([bookId,status,createdAt])
+}
+model Collection {
+  id String @id @default(uuid()) @db.Uuid
+  slug String @unique
+  title String
+  description String @db.Text
+  coverUrl String?
+  published Boolean @default(false)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  books CollectionBook[]
+}
+model CollectionBook {
+  collectionId String @db.Uuid
+  bookId String @db.Uuid
+  sortOrder Int @default(0)
+  collection Collection @relation(fields:[collectionId],references:[id],onDelete:Cascade)
+  book Book @relation(fields:[bookId],references:[id],onDelete:Cascade)
+  @@id([collectionId,bookId])
+  @@index([bookId])
+}
+model AuditLog {
+  id String @id @default(uuid()) @db.Uuid
+  actorId String? @db.Uuid
+  action String
+  entity String
+  entityId String?
+  metadata Json?
+  createdAt DateTime @default(now())
+  actor User? @relation(fields:[actorId],references:[id],onDelete:SetNull)
+  @@index([createdAt])
+}
+model RateLimit {
+  key String @id
+  count Int @default(1)
+  resetAt DateTime
+  @@index([resetAt])
+}

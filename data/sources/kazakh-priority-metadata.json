@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "provider": "KAZAKH_VERIFIED",
+  "generatedAt": "2026-11-15T08:06:02.381684+00:00",
+  "metadataLicense": "Factual metadata with attribution; original short annotations; no protected source prose copied.",
+  "records": [
+    {
+      "externalId": "dulatuly-baqytsyz-zhamal",
+      "title": "Бақытсыз Жамал",
+      "authors": [
+        {
+          "name": "Міржақып Дулатұлы"
+        }
+      ],
+      "sourceUrl": "https://adebiportal.kz/kz/retailing/view/387",
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Жамалдың тағдыры мен әйел теңдігі мәселесін баяндайтын роман.",
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "kazakh-novels",
+          "name": "Романдар",
+          "nameRu": "Романы",
+          "nameEn": "Novels"
+        }
+      ],
+      "files": [],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Factual bibliographic metadata only. Full-text, edition, translation, recording and cover redistribution rights have not been established.",
+        "jurisdiction": "Kazakhstan; metadata only",
+        "evidenceUrl": "https://adebiportal.kz/kz/retailing/view/387",
+        "notes": "No full text or source description copied. Description is a short original catalog annotation. A site offering reading does not grant redistribution rights. Repressed/posthumously rehabilitated authors require separate term review.",
+        "checkedAt": "2026-11-15T08:06:02.381684+00:00"
+      },
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://adebiportal.kz/kz/retailing/view/387",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode"
+        ],
+        "annotation": "Original factual catalog annotation, not a quotation or literary text."
+      }
+    },
+    {
+      "externalId": "dulatuly-oyan-qazaq",
+      "title": "Оян, қазақ!",
+      "authors": [
+        {
+          "name": "Міржақып Дулатұлы"
+        }
+      ],
+      "sourceUrl": "https://nabrk.kz/FileStore/dataFiles/d1/db/1640465/content/full.pdf",
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Ағартушылық пен ұлттық сананы ояту тақырыбындағы өлеңдер жинағы.",
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "kazakh-poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "files": [],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Factual bibliographic metadata only. Full-text, edition, translation, recording and cover redistribution rights have not been established.",
+        "jurisdiction": "Kazakhstan; metadata only",
+        "evidenceUrl": "https://nabrk.kz/FileStore/dataFiles/d1/db/1640465/content/full.pdf",
+        "notes": "No full text or source description copied. Description is a short original catalog annotation. A site offering reading does not grant redistribution rights. Repressed/posthumously rehabilitated authors require separate term review.",
+        "checkedAt": "2026-11-15T08:06:02.381684+00:00"
+      },
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://nabrk.kz/FileStore/dataFiles/d1/db/1640465/content/full.pdf",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode"
+        ],
+        "annotation": "Original factual catalog annotation, not a quotation or literary text."
+      }
+    },
+    {
+      "externalId": "toraygyrov-qamar-sulu",
+      "title": "Қамар сұлу",
+      "authors": [
+        {
+          "name": "Сұлтанмахмұт Торайғыров"
+        }
+      ],
+      "sourceUrl": "https://adebiportal.kz/kz/news/view/aiel-tendigi-taqyrybyndagy-tungys-roman__10001040",
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Қамардың тағдыры арқылы әлеуметтік теңсіздікті суреттейтін роман.",
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "kazakh-novels",
+          "name": "Романдар",
+          "nameRu": "Романы",
+          "nameEn": "Novels"
+        }
+      ],
+      "files": [],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Factual bibliographic metadata only. Full-text, edition, translation, recording and cover redistribution rights have not been established.",
+        "jurisdiction": "Kazakhstan; metadata only",
+        "evidenceUrl": "https://adebiportal.kz/kz/news/view/aiel-tendigi-taqyrybyndagy-tungys-roman__10001040",
+        "notes": "No full text or source description copied. Description is a short original catalog annotation. A site offering reading does not grant redistribution rights. Repressed/posthumously rehabilitated authors require separate term review.",
+        "checkedAt": "2026-11-15T08:06:02.381684+00:00"
+      },
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://adebiportal.kz/kz/news/view/aiel-tendigi-taqyrybyndagy-tungys-roman__10001040",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode"
+        ],
+        "annotation": "Original factual catalog annotation, not a quotation or literary text."
+      }
+    },
+    {
+      "externalId": "aimauytov-aqbilek",
+      "title": "Ақбілек",
+      "authors": [
+        {
+          "name": "Жүсіпбек Аймауытов"
+        }
+      ],
+      "sourceUrl": "https://adebiportal.kz/kz/retailing/view/346",
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Ақбілек бейнесі мен оның өмір жолын арқау еткен роман.",
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "kazakh-novels",
+          "name": "Романдар",
+          "nameRu": "Романы",
+          "nameEn": "Novels"
+        }
+      ],
+      "files": [],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Factual bibliographic metadata only. Full-text, edition, translation, recording and cover redistribution rights have not been established.",
+        "jurisdiction": "Kazakhstan; metadata only",
+        "evidenceUrl": "https://adebiportal.kz/kz/retailing/view/346",
+        "notes": "No full text or source description copied. Description is a short original catalog annotation. A site offering reading does not grant redistribution rights. Repressed/posthumously rehabilitated authors require separate term review.",
+        "checkedAt": "2026-11-15T08:06:02.381684+00:00"
+      },
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://adebiportal.kz/kz/retailing/view/346",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode"
+        ],
+        "annotation": "Original factual catalog annotation, not a quotation or literary text."
+      }
+    },
+    {
+      "externalId": "auezov-abai-zholy",
+      "title": "Абай жолы",
+      "authors": [
+        {
+          "name": "Мұхтар Әуезов"
+        }
+      ],
+      "sourceUrl": "https://adebiportal.kz/kz/audiobooks/view/171",
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Абайдың өмірі мен қазақ қоғамын бейнелейтін роман-эпопея.",
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "kazakh-novels",
+          "name": "Романдар",
+          "nameRu": "Романы",
+          "nameEn": "Novels"
+        },
+        {
+          "slug": "kazakh-history",
+          "name": "Тарихи шығармалар",
+          "nameRu": "Исторические произведения",
+          "nameEn": "Historical works"
+        }
+      ],
+      "files": [],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Factual bibliographic metadata only. Full-text, edition, translation, recording and cover redistribution rights have not been established.",
+        "jurisdiction": "Kazakhstan; metadata only",
+        "evidenceUrl": "https://adebiportal.kz/kz/audiobooks/view/171",
+        "notes": "No full text or source description copied. Description is a short original catalog annotation. A site offering reading does not grant redistribution rights. Repressed/posthumously rehabilitated authors require separate term review.",
+        "checkedAt": "2026-11-15T08:06:02.381684+00:00"
+      },
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://adebiportal.kz/kz/audiobooks/view/171",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode"
+        ],
+        "annotation": "Original factual catalog annotation, not a quotation or literary text."
+      }
+    },
+    {
+      "externalId": "soqpaqbaev-menin-atym-qozha",
+      "title": "Менің атым Қожа",
+      "authors": [
+        {
+          "name": "Бердібек Соқпақбаев"
+        }
+      ],
+      "sourceUrl": "https://atyrau-edu.kz/index.php/fund/show/a62c2eda-8429-4c13-b768-ce69fc8bda45",
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Қожа есімді оқушының өмірі мен мінезін баяндайтын балаларға арналған повесть.",
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "kazakh-children",
+          "name": "Балалар әдебиеті",
+          "nameRu": "Детская литература",
+          "nameEn": "Children’s literature"
+        }
+      ],
+      "files": [],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Factual bibliographic metadata only. Full-text, edition, translation, recording and cover redistribution rights have not been established.",
+        "jurisdiction": "Kazakhstan; metadata only",
+        "evidenceUrl": "https://atyrau-edu.kz/index.php/fund/show/a62c2eda-8429-4c13-b768-ce69fc8bda45",
+        "notes": "No full text or source description copied. Description is a short original catalog annotation. A site offering reading does not grant redistribution rights. Repressed/posthumously rehabilitated authors require separate term review.",
+        "checkedAt": "2026-11-15T08:06:02.381684+00:00"
+      },
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://atyrau-edu.kz/index.php/fund/show/a62c2eda-8429-4c13-b768-ce69fc8bda45",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode"
+        ],
+        "annotation": "Original factual catalog annotation, not a quotation or literary text."
+      }
+    },
+    {
+      "externalId": "esenberlin-koshpendiler",
+      "title": "Көшпенділер",
+      "authors": [
+        {
+          "name": "Ілияс Есенберлин"
+        }
+      ],
+      "sourceUrl": "https://adebiportal.kz/kz/100kitap/iliias-esenberlin-koshpendiler",
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Қазақ тарихын арқау еткен тарихи романдар трилогиясы.",
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "kazakh-novels",
+          "name": "Романдар",
+          "nameRu": "Романы",
+          "nameEn": "Novels"
+        },
+        {
+          "slug": "kazakh-history",
+          "name": "Тарихи шығармалар",
+          "nameRu": "Исторические произведения",
+          "nameEn": "Historical works"
+        }
+      ],
+      "files": [],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Factual bibliographic metadata only. Full-text, edition, translation, recording and cover redistribution rights have not been established.",
+        "jurisdiction": "Kazakhstan; metadata only",
+        "evidenceUrl": "https://adebiportal.kz/kz/100kitap/iliias-esenberlin-koshpendiler",
+        "notes": "No full text or source description copied. Description is a short original catalog annotation. A site offering reading does not grant redistribution rights. Repressed/posthumously rehabilitated authors require separate term review.",
+        "checkedAt": "2026-11-15T08:06:02.381684+00:00"
+      },
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://adebiportal.kz/kz/100kitap/iliias-esenberlin-koshpendiler",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode"
+        ],
+        "annotation": "Original factual catalog annotation, not a quotation or literary text."
+      }
+    },
+    {
+      "externalId": "muratbekov-zhusan-iisi",
+      "title": "Жусан иісі",
+      "authors": [
+        {
+          "name": "Сайын Мұратбеков"
+        }
+      ],
+      "sourceUrl": "https://adebiportal.kz/kz/multimedia/audio/sayyn-muratbekov-zhusan-iysy__317",
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Соғыс жылдарындағы ауыл балалары мен Аянның тағдырын суреттейтін шығарма.",
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "kazakh-stories",
+          "name": "Әңгімелер",
+          "nameRu": "Рассказы",
+          "nameEn": "Stories"
+        }
+      ],
+      "files": [],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Factual bibliographic metadata only. Full-text, edition, translation, recording and cover redistribution rights have not been established.",
+        "jurisdiction": "Kazakhstan; metadata only",
+        "evidenceUrl": "https://adebiportal.kz/kz/multimedia/audio/sayyn-muratbekov-zhusan-iysy__317",
+        "notes": "No full text or source description copied. Description is a short original catalog annotation. A site offering reading does not grant redistribution rights. Repressed/posthumously rehabilitated authors require separate term review.",
+        "checkedAt": "2026-11-15T08:06:02.381684+00:00"
+      },
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://adebiportal.kz/kz/multimedia/audio/sayyn-muratbekov-zhusan-iysy__317",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode"
+        ],
+        "annotation": "Original factual catalog annotation, not a quotation or literary text."
+      }
+    }
+  ]
+}

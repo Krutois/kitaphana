@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-12-02T07:19:03.908Z",
+  "apply": true,
+  "verified": 1,
+  "records": [
+    {
+      "bookId": "c518d165-5fd3-4015-9abf-59430d11632f",
+      "title": "Pride and Prejudice",
+      "provider": "GUTENBERG",
+      "externalId": "1342",
+      "applied": true,
+      "status": "VERIFIED_EDITION_COVER",
+      "source": "PROJECT_GUTENBERG",
+      "editionSourceUrl": "https://www.gutenberg.org/ebooks/1342",
+      "sourceManifest": "data/sources/snapshots/verified-covers/gutenberg-peacock-36204b204a482a62fa9cd1327600b16fe0aac1e69deb99983f3c1701e7d8b3c4.json",
+      "sourceManifestSha256": "36204b204a482a62fa9cd1327600b16fe0aac1e69deb99983f3c1701e7d8b3c4",
+      "sourceEpubSha256": "fd519471687295a8b2492d9e413bc24bee21ade9808d8af29899a16e8599064e",
+      "bookFileId": "7eb51764-e8db-4d3a-917c-03122d2be9a3",
+      "archivePath": "OEBPS/3217203410646350001_cover.jpg",
+      "imageSha256": "a34ea3643b23209f1749ced8af76c398acab13d295880fc58710849e507e91b8",
+      "mimeType": "image/jpeg",
+      "width": 1482,
+      "height": 2304,
+      "bytes": 257529,
+      "publicUrl": "/verified-covers/a34ea3643b23209f1749ced8af76c398acab13d295880fc58710849e507e91b8.jpg",
+      "license": "1894 Peacock cover design by Hugh Thomson, public domain in jurisdictions with a life plus 70 years term. Exact EPUB image retained.",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pp1894-000-00.jpg",
+      "jurisdiction": "Kazakhstan; expired copyright term for the 1894 cover artwork",
+      "reviewedArtContributors": [
+        {
+          "name": "Hugh Thomson",
+          "deathYear": 1920,
+          "roles": [
+            "art",
+            "ill"
+          ],
+          "evidenceUrl": "https://janeaustens.house/object/peacock-edition-of-pride-and-prejudice/",
+          "lifeSourceUrl": "https://commons.wikimedia.org/wiki/File:Pp1894-000-00.jpg",
+          "lifeSourceSha256": "5e348141bf3879634e0acb5a3cb20743ee9c5dc730d3b2c8e17b21b8f9d370f7"
+        }
+      ],
+      "checkedAt": "2026-12-02T07:19:03.802Z",
+      "imageBytesUnmodified": true,
+      "note": "Raster cover from the exact imported EPUB. The source layout and original artwork are retained."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "provider": "KAZAKH_VERIFIED",
+  "generatedAt": "2026-11-13T17:04:21.738743+00:00",
+  "metadataLicense": "Factual bibliographic statements with source attribution; no source prose, image, audio or full text reproduced.",
+  "records": [
+    {
+      "externalId": "abai-qara-sozder",
+      "sourceUrl": "https://adebiportal.kz/kz/multimedia/audio/abai-qara-sozder__214",
+      "title": "Қара сөздер",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы"
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "",
+      "subjects": [
+        "Қазақ әдебиеті"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        }
+      ],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Bibliographic facts only. No permission to redistribute the source edition, modern editing, translation, recording or cover has been established.",
+        "jurisdiction": "Kazakhstan; metadata only; edition rights unverified",
+        "evidenceUrl": "https://adebiportal.kz/kz/multimedia/audio/abai-qara-sozder__214",
+        "notes": "Title/author and any stated publication year verified from the cited work/catalog reference. No prose, recording, cover, review, rating, ISBN or page count copied. A work being readable on another site is not redistribution permission. Repressed authors may have a different protection term; no public-domain inference made.",
+        "checkedAt": "2026-11-13T17:04:21.738743+00:00"
+      },
+      "files": [],
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://adebiportal.kz/kz/multimedia/audio/abai-qara-sozder__214",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode"
+        ]
+      }
+    },
+    {
+      "externalId": "altynsarin-qazaq-hrestomatiyasy",
+      "sourceUrl": "https://adebiportal.kz/kz/audiobooks/view/582",
+      "title": "Қазақ хрестоматиясы",
+      "authors": [
+        {
+          "name": "Ыбырай Алтынсарин"
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "",
+      "subjects": [
+        "Қазақ әдебиеті"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        }
+      ],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Bibliographic facts only. No permission to redistribute the source edition, modern editing, translation, recording or cover has been established.",
+        "jurisdiction": "Kazakhstan; metadata only; edition rights unverified",
+        "evidenceUrl": "https://adebiportal.kz/kz/audiobooks/view/582",
+        "notes": "Title/author and any stated publication year verified from the cited work/catalog reference. No prose, recording, cover, review, rating, ISBN or page count copied. A work being readable on another site is not redistribution permission. Repressed authors may have a different protection term; no public-domain inference made.",
+        "checkedAt": "2026-11-13T17:04:21.738743+00:00"
+      },
+      "files": [],
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://adebiportal.kz/kz/audiobooks/view/582",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode"
+        ]
+      }
+    },
+    {
+      "externalId": "baitursynuly-masa",
+      "sourceUrl": "https://adebiportal.kz/kz/news/view/axmet-baitursynuly-turaly-onsaqty-derek__23490",
+      "title": "Маса",
+      "authors": [
+        {
+          "name": "Ахмет Байтұрсынұлы"
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": 1911,
+      "description": "",
+      "subjects": [
+        "Қазақ әдебиеті"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        }
+      ],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Bibliographic facts only. No permission to redistribute the source edition, modern editing, translation, recording or cover has been established.",
+        "jurisdiction": "Kazakhstan; metadata only; edition rights unverified",
+        "evidenceUrl": "https://adebiportal.kz/kz/news/view/axmet-baitursynuly-turaly-onsaqty-derek__23490",
+        "notes": "Title/author and any stated publication year verified from the cited work/catalog reference. No prose, recording, cover, review, rating, ISBN or page count copied. A work being readable on another site is not redistribution permission. Repressed authors may have a different protection term; no public-domain inference made.",
+        "checkedAt": "2026-11-13T17:04:21.738743+00:00"
+      },
+      "files": [],
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://adebiportal.kz/kz/news/view/axmet-baitursynuly-turaly-onsaqty-derek__23490",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode",
+          "publicationYear"
+        ]
+      }
+    },
+    {
+      "externalId": "shakarim-ush-anyq",
+      "sourceUrl": "https://adebiportal.kz/kz/books/view/sakarim-qudaiberdiuly-us-anyq__4091",
+      "title": "Үш анық",
+      "authors": [
+        {
+          "name": "Шәкәрім Құдайбердіұлы"
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "",
+      "subjects": [
+        "Қазақ әдебиеті"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        }
+      ],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Bibliographic facts only. No permission to redistribute the source edition, modern editing, translation, recording or cover has been established.",
+        "jurisdiction": "Kazakhstan; metadata only; edition rights unverified",
+        "evidenceUrl": "https://adebiportal.kz/kz/books/view/sakarim-qudaiberdiuly-us-anyq__4091",
+        "notes": "Title/author and any stated publication year verified from the cited work/catalog reference. No prose, recording, cover, review, rating, ISBN or page count copied. A work being readable on another site is not redistribution permission. Repressed authors may have a different protection term; no public-domain inference made.",
+        "checkedAt": "2026-11-13T17:04:21.738743+00:00"
+      },
+      "files": [],
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://adebiportal.kz/kz/books/view/sakarim-qudaiberdiuly-us-anyq__4091",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode"
+        ]
+      }
+    },
+    {
+      "externalId": "zhumabayev-batyr-bayan",
+      "sourceUrl": "https://adebiportal.kz/upload/1/2017/10/16/34dcdc1e8cf360a39cfc4a693507552d.pdf",
+      "title": "Батыр Баян",
+      "authors": [
+        {
+          "name": "Мағжан Жұмабаев"
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": 1923,
+      "description": "",
+      "subjects": [
+        "Қазақ әдебиеті"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        }
+      ],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Bibliographic facts only. No permission to redistribute the source edition, modern editing, translation, recording or cover has been established.",
+        "jurisdiction": "Kazakhstan; metadata only; edition rights unverified",
+        "evidenceUrl": "https://adebiportal.kz/upload/1/2017/10/16/34dcdc1e8cf360a39cfc4a693507552d.pdf",
+        "notes": "Title/author and any stated publication year verified from the cited work/catalog reference. No prose, recording, cover, review, rating, ISBN or page count copied. A work being readable on another site is not redistribution permission. Repressed authors may have a different protection term; no public-domain inference made.",
+        "checkedAt": "2026-11-13T17:04:21.738743+00:00"
+      },
+      "files": [],
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://adebiportal.kz/upload/1/2017/10/16/34dcdc1e8cf360a39cfc4a693507552d.pdf",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode",
+          "publicationYear"
+        ]
+      }
+    },
+    {
+      "externalId": "seifullin-tar-zhol",
+      "sourceUrl": "https://adebiportal.kz/kz/retailing/view/397",
+      "title": "Тар жол, тайғақ кешу",
+      "authors": [
+        {
+          "name": "Сәкен Сейфуллин"
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": 1927,
+      "description": "",
+      "subjects": [
+        "Қазақ әдебиеті"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        }
+      ],
+      "rights": {
+        "status": "METADATA_ONLY",
+        "license": "Bibliographic facts only. No permission to redistribute the source edition, modern editing, translation, recording or cover has been established.",
+        "jurisdiction": "Kazakhstan; metadata only; edition rights unverified",
+        "evidenceUrl": "https://adebiportal.kz/kz/retailing/view/397",
+        "notes": "Title/author and any stated publication year verified from the cited work/catalog reference. No prose, recording, cover, review, rating, ISBN or page count copied. A work being readable on another site is not redistribution permission. Repressed authors may have a different protection term; no public-domain inference made.",
+        "checkedAt": "2026-11-13T17:04:21.738743+00:00"
+      },
+      "files": [],
+      "rawMetadata": {
+        "recordLevel": "work",
+        "source": "https://adebiportal.kz/kz/retailing/view/397",
+        "verifiedFields": [
+          "title",
+          "author",
+          "languageCode",
+          "publicationYear"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "provider": "KAZAKH_VERIFIED",
+  "generatedAt": "2026-11-26T16:17:01.251166+00:00",
+  "metadataLicense": "Factual bibliographic attribution; original Kazakh novel public domain in Kazakhstan; no protected commentary or images copied.",
+  "records": [
+    {
+      "externalId": "toraygyrov-qamar-sulu",
+      "title": "Қамар сұлу",
+      "authors": [
+        {
+          "name": "Сұлтанмахмұт Торайғыров",
+          "birthYear": 1893,
+          "deathYear": 1920
+        }
+      ],
+      "sourceUrl": "https://www.toraigyrov.tou.edu.kz/3.html",
+      "languageCode": "kk",
+      "publicationYear": 1914,
+      "description": "Сұлтанмахмұт Торайғыровтың толық қазақша романы. Торайғыров университетінің электрондық транскрипциясы; автордың мәтіні, абзацтары мен өлең жолдары сақталған.",
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-novels",
+          "name": "Романдар",
+          "nameRu": "Романы",
+          "nameEn": "Novels"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "Underlying original Kazakh novel public domain in Kazakhstan; author died 1920, ordinary life+70 expired. Faithful format conversion only.",
+        "licenseUrl": "https://adilet.zan.kz/eng/docs/Z960000006_",
+        "jurisdiction": "Kazakhstan; underlying original literary text only; no worldwide claim",
+        "evidenceUrl": "https://www.toraigyrov.tou.edu.kz/3.html",
+        "checkedAt": "2026-11-26T16:17:01.251166+00:00",
+        "notes": "Author 1893–1920 confirmed by Toraighyrov University memorial biography (index.html). No posthumous rehabilitation extension applicable: died from illness in 1920. No modern footnotes, translation, commentary, website layout or images reproduced. Complete initial verse, all source literary paragraphs and terminal death scene preserved. All 943 literary paragraphs were independently matched against https://kitaphubai.kz/index.php?id=qamar-sulu&page=read ignoring whitespace only, including the full first and final literary paragraphs; independent HTML SHA-256 0cae585ec51521743d31d0bd9dcf86a744483772daf5ccd0cea4245b7534f79e. This comparison source is not redistributed. Source has no numbered chapters; navigation uses three authentic passage incipits. This does not grant rights to source website or modern print editions."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://www.toraigyrov.tou.edu.kz/3.html",
+          "sha256": "16f3518587c5e8bfb41d6ffbcdfb5f66520dc476ff949a502ca4587a563ce762",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-expansion/qamar-sulu-2d857bde138969f2ba86.epub"
+        }
+      ],
+      "rawMetadata": {
+        "recordLevel": "edition",
+        "workType": "novel",
+        "sourceTextFile": "data/sources/files/kazakh-expansion/qamar-sulu-2d857bde138969f2ba86.txt",
+        "sourceHtmlFile": ".local/import-cache/kazakh-expansion/tou-qamar.html",
+        "sourceParagraphCount": 943,
+        "omittedEditorialFootnoteCount": 9,
+        "fullBookValidation": {
+          "status": "SOURCE_VERIFIED",
+          "workType": "novel",
+          "complete": true,
+          "originalLanguage": "kk",
+          "textLanguage": "kk",
+          "sourceEdition": "Complete Toraighyrov University Kazakh HTML transcription, 3.html; print edition unspecified; original source has no numbered chapters",
+          "chapterCount": 1,
+          "readingLandmarkCount": 3,
+          "chapters": [
+            {
+              "title": "Жіңішке сымға тартқан әні қандай.",
+              "href": "work.xhtml#p0",
+              "firstText": "Жіңішке сымға тартқан әні қандай."
+            },
+            {
+              "title": "Балауыз, балбыраған бала бұлбұл",
+              "href": "work.xhtml#p471",
+              "firstText": "Балауыз, балбыраған бала бұлбұл"
+            },
+            {
+              "title": "Сені кім отқа салған шырылдатып,",
+              "href": "work.xhtml#p918",
+              "firstText": "Сені кім отқа салған шырылдатып,"
+            }
+          ],
+          "firstChapter": {
+            "title": "Жіңішке сымға тартқан әні қандай.",
+            "href": "work.xhtml#p0",
+            "firstText": "Жіңішке сымға тартқан әні қандай."
+          },
+          "anotherChapter": {
+            "title": "Балауыз, балбыраған бала бұлбұл",
+            "href": "work.xhtml#p471",
+            "firstText": "Балауыз, балбыраған бала бұлбұл"
+          },
+          "lastLiteraryChapter": {
+            "title": "Сені кім отқа салған шырылдатып,",
+            "href": "work.xhtml#p918",
+            "firstText": "Сені кім отқа салған шырылдатып,"
+          },
+          "firstTextAnchor": "Жіңішке сымға тартқан әні қандай.",
+          "anotherTextAnchor": "Балауыз, балбыраған бала бұлбұл",
+          "endingTextAnchor": "алым тұрмысынан ақыреттің әділ тұрмысына қарай арманда көшіп жүре берді. Жұма күні екінді уақыт еді.",
+          "sourceTextSha256": "2d857bde138969f2ba868edbec61ab367dff23b57ee52527cb80d3d95eb4d3db",
+          "sourceHtmlSha256": "dc7bc4311ec1f794307c157b1e4e0ef5b7eb7424f713ed0a11dbb04e4401e715",
+          "checkedAt": "2026-11-26T16:17:01.251166+00:00"
+        }
+      }
+    }
+  ]
+}

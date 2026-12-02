@@ -1,0 +1,12 @@
+node_modules
+.next
+package-lock.json
+.local
+private-storage
+public
+prisma/migrations
+playwright-report
+test-results
+test-results-*
+# Immutable source bytes are pinned by SHA-256 in persisted import jobs.
+data/sources

@@ -1,0 +1,1808 @@
+{
+  "version": 1,
+  "provider": "KAZAKH_VERIFIED",
+  "generatedAt": "2026-11-15T00:00:00Z",
+  "metadataLicense": "Factual metadata and attribution; source text CC BY-SA 4.0; underlying original works public domain in Kazakhstan.",
+  "records": [
+    {
+      "externalId": "ws-115457",
+      "canonicalKey": "edition:wikisource:115457",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=1364314",
+      "title": "Кел, балалар, оқылық",
+      "authors": [
+        {
+          "name": "Ыбырай Алтынсарин",
+          "deathYear": 1889
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=1364314",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1889; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 1364314. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%9A%D0%B5%D0%BB%2C+%D0%B1%D0%B0%D0%BB%D0%B0%D0%BB%D0%B0%D1%80%2C+%D0%BE%D2%9B%D1%8B%D0%BB%D1%8B%D2%9B&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=1364314",
+          "sha256": "f9ca5ac87e84d6b33dbe3abf948392b07eb40e5247fae2d3bb4f9358dce8070d",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-115457-1364314-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 1364314,
+        "sourcePageId": 115457,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/74591af80e857b6eaa3fd5f68f67393f10e805e531968138df72e714010b82e7.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-115457-1364314-v1.txt",
+        "sourceTextSha256": "429d1d500ea0192472b671f66959d24f627a9b0911fc031327801c1fbc5707e2",
+        "sourceFirstLine": "Бір Құдайға сыйынып,",
+        "sourceLastLine": "Ықыласпен тоқылық!",
+        "sourceLineCount": 78,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 17,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%9A%D0%B5%D0%BB%2C+%D0%B1%D0%B0%D0%BB%D0%B0%D0%BB%D0%B0%D1%80%2C+%D0%BE%D2%9B%D1%8B%D0%BB%D1%8B%D2%9B&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110294",
+      "canonicalKey": "edition:wikisource:110294",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=372700",
+      "title": "Интернатта оқып жүр",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=372700",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 372700. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D1%82%D0%B0+%D0%BE%D2%9B%D1%8B%D0%BF+%D0%B6%D2%AF%D1%80&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=372700",
+          "sha256": "6e9e8d8e9ca8a80925092b9cd69c16bbb5a5333e52d726a91d00b6c064c11096",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110294-372700-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 372700,
+        "sourcePageId": 110294,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/17bada47179f188800fbb8a74219befb9164e3c509688351181fca3b9c788064.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110294-372700-v1.txt",
+        "sourceTextSha256": "3c22e2dacbe2023e96399644abceaac708c587895dcca6e653e80a8ecdab8c78",
+        "sourceFirstLine": "Интернатта оқып жүр",
+        "sourceLastLine": "Қалайынша қайда енуге?",
+        "sourceLineCount": 77,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 1,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D1%82%D0%B0+%D0%BE%D2%9B%D1%8B%D0%BF+%D0%B6%D2%AF%D1%80&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110299",
+      "canonicalKey": "edition:wikisource:110299",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=1316812",
+      "title": "Әсемпаз болма әрнеге",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=1316812",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 1316812. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D3%98%D1%81%D0%B5%D0%BC%D0%BF%D0%B0%D0%B7+%D0%B1%D0%BE%D0%BB%D0%BC%D0%B0+%D3%99%D1%80%D0%BD%D0%B5%D0%B3%D0%B5&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=1316812",
+          "sha256": "986fa9254508e1d605a51c2d62e79d977fd3ee4b1dab93afb3f87f77334c9ea3",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110299-1316812-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 1316812,
+        "sourcePageId": 110299,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/47410bc664b16a9889b9683646c1c03bc4b9c952e1594b634e444e13408e61df.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110299-1316812-v1.txt",
+        "sourceTextSha256": "41f4054b1ba444d37c74ff1be8538b08b1ee0120c0c43e5119eb1250c8b96116",
+        "sourceFirstLine": "Әсемпаз болма әрнеге,",
+        "sourceLastLine": "Тыныш өлсеңші тегінде.",
+        "sourceLineCount": 48,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 12,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D3%98%D1%81%D0%B5%D0%BC%D0%BF%D0%B0%D0%B7+%D0%B1%D0%BE%D0%BB%D0%BC%D0%B0+%D3%99%D1%80%D0%BD%D0%B5%D0%B3%D0%B5&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110537",
+      "canonicalKey": "edition:wikisource:110537",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=372765",
+      "title": "Қалың елім, қазағым, қайран жұртым",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=372765",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 372765. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D2%9A%D0%B0%D0%BB%D1%8B%D2%A3+%D0%B5%D0%BB%D1%96%D0%BC%2C+%D2%9B%D0%B0%D0%B7%D0%B0%D2%93%D1%8B%D0%BC%2C+%D2%9B%D0%B0%D0%B9%D1%80%D0%B0%D0%BD+%D0%B6%D2%B1%D1%80%D1%82%D1%8B%D0%BC&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=372765",
+          "sha256": "ce7d00c3d371daceb41031ac322bc09cec9c49d983bfd2784f6af3eb10100f01",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110537-372765-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 372765,
+        "sourcePageId": 110537,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/bd3d0177085d7f19feaafa216c85a0f268d9960b44d7d9131f71e5b06de92058.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110537-372765-v1.txt",
+        "sourceTextSha256": "1dfa7a8afb769a1273563c09159ee078fc06b1b6b26eeaa791d72781259ce56d",
+        "sourceFirstLine": "Қалың елім, қазағым, қайран жұртым,",
+        "sourceLastLine": "Пыш-пыш демей қала ма ол да астыртын?",
+        "sourceLineCount": 30,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 2,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D2%9A%D0%B0%D0%BB%D1%8B%D2%A3+%D0%B5%D0%BB%D1%96%D0%BC%2C+%D2%9B%D0%B0%D0%B7%D0%B0%D2%93%D1%8B%D0%BC%2C+%D2%9B%D0%B0%D0%B9%D1%80%D0%B0%D0%BD+%D0%B6%D2%B1%D1%80%D1%82%D1%8B%D0%BC&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110287",
+      "canonicalKey": "edition:wikisource:110287",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=756384",
+      "title": "Қыс",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=756384",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 756384. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D2%9A%D1%8B%D1%81&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=756384",
+          "sha256": "571e2acbf5458b7d2a8685d788ac1d235737914393924dd211d630cff2eb1477",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110287-756384-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 756384,
+        "sourcePageId": 110287,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/3baf3967dc7174a0cb5f2ca0efb6c5a6341590e1b030887cc08aa07893a893af.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110287-756384-v1.txt",
+        "sourceTextSha256": "7bd23536ff2455a4c06d2ecdfe7dd936e3b004b3aae40bbb44bf0998330669c2",
+        "sourceFirstLine": "Ақ киімді, денелі, ақ сақалды,",
+        "sourceLastLine": "Құр жібер мына антұрған кәрі шалды.",
+        "sourceLineCount": 24,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 1,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D2%9A%D1%8B%D1%81&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110286",
+      "canonicalKey": "edition:wikisource:110286",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=372704",
+      "title": "Күз",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=372704",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 372704. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%9A%D2%AF%D0%B7&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=372704",
+          "sha256": "a6b09297eb3c524b6e52b0df342d3ef40896761869059ec28f9629f1f1efd2da",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110286-372704-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 372704,
+        "sourcePageId": 110286,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/17f032533035d578da504bdb0a89123506e20cc08498146f5a1c065a5d41240e.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110286-372704-v1.txt",
+        "sourceTextSha256": "4f47f30a236d1d0d0209c4b49cabb0eeff5474bbdd12e1c649b6ad1ca142a9c5",
+        "sourceFirstLine": "Сұр бұлт түсі суық қаптайды аспан,",
+        "sourceLastLine": "Ыстан қорыққан қазақтың құрысын заңы.",
+        "sourceLineCount": 24,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 6,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%9A%D2%AF%D0%B7&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110304",
+      "canonicalKey": "edition:wikisource:110304",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=1115352",
+      "title": "Желсіз түнде жарық ай",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=1115352",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 1115352. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%96%D0%B5%D0%BB%D1%81%D1%96%D0%B7+%D1%82%D2%AF%D0%BD%D0%B4%D0%B5+%D0%B6%D0%B0%D1%80%D1%8B%D2%9B+%D0%B0%D0%B9&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=1115352",
+          "sha256": "55857248a4bb18c977820a9dff5d65de8313ac2834ad9a43c2082df8dc272edd",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110304-1115352-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 1115352,
+        "sourcePageId": 110304,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/906689141dbd00891a6bef8b4f6463da67f280587ad28c3fe42313bba1aed281.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110304-1115352-v1.txt",
+        "sourceTextSha256": "d3af20f415b7d189724c8b6f63f3cbdb5820ee47925f01908e3beca7d646fa59",
+        "sourceFirstLine": "Желсіз түнде жарық ай,",
+        "sourceLastLine": "Тамаққа кіріп иегі?",
+        "sourceLineCount": 20,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 5,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%96%D0%B5%D0%BB%D1%81%D1%96%D0%B7+%D1%82%D2%AF%D0%BD%D0%B4%D0%B5+%D0%B6%D0%B0%D1%80%D1%8B%D2%9B+%D0%B0%D0%B9&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110333",
+      "canonicalKey": "edition:wikisource:110333",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=372354",
+      "title": "Білімдіден шыққан сөз",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=372354",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 372354. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%91%D1%96%D0%BB%D1%96%D0%BC%D0%B4%D1%96%D0%B4%D0%B5%D0%BD+%D1%88%D1%8B%D2%9B%D2%9B%D0%B0%D0%BD+%D1%81%D3%A9%D0%B7&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=372354",
+          "sha256": "34040112fe9b357c1ff32c4cef64e7ac4c5540a626fea94be3310da838ae0499",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110333-372354-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 372354,
+        "sourcePageId": 110333,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/c50d9b13b9d1939c3d00c0c82f3486991b463e48bbfde73a4833cd9200315fa3.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110333-372354-v1.txt",
+        "sourceTextSha256": "f4339d28aa7c6891043f5069fb4aabeb590ddf5dd12d133da6aad5120b30df55",
+        "sourceFirstLine": "Білімдіден шыққан сөз",
+        "sourceLastLine": "Мейлі қамқа, мейлі бөз.",
+        "sourceLineCount": 32,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 8,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%91%D1%96%D0%BB%D1%96%D0%BC%D0%B4%D1%96%D0%B4%D0%B5%D0%BD+%D1%88%D1%8B%D2%9B%D2%9B%D0%B0%D0%BD+%D1%81%D3%A9%D0%B7&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110562",
+      "canonicalKey": "edition:wikisource:110562",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=372808",
+      "title": "Әуелде бір суық мұз – ақыл зерек",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=372808",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 372808. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D3%98%D1%83%D0%B5%D0%BB%D0%B4%D0%B5+%D0%B1%D1%96%D1%80+%D1%81%D1%83%D1%8B%D2%9B+%D0%BC%D2%B1%D0%B7+%E2%80%93+%D0%B0%D2%9B%D1%8B%D0%BB+%D0%B7%D0%B5%D1%80%D0%B5%D0%BA&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=372808",
+          "sha256": "83d2fb8e8d99b1f46040f9c0d1cadfffaee5781756b0fa4858182b4306d86b68",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110562-372808-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 372808,
+        "sourcePageId": 110562,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/b4ff811fc81db419731a9106070eda3a682f2479246d5f27cfcf03a9e68dc1c1.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110562-372808-v1.txt",
+        "sourceTextSha256": "f461c5326be42a745582485ff090626dbb46c08288ef7fd1a32262c5f7aff0e1",
+        "sourceFirstLine": "Әуелде бір суық мұз – ақыл зерек,",
+        "sourceLastLine": "Ғылым сол үшеуінің жөнін білмек.",
+        "sourceLineCount": 12,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 3,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D3%98%D1%83%D0%B5%D0%BB%D0%B4%D0%B5+%D0%B1%D1%96%D1%80+%D1%81%D1%83%D1%8B%D2%9B+%D0%BC%D2%B1%D0%B7+%E2%80%93+%D0%B0%D2%9B%D1%8B%D0%BB+%D0%B7%D0%B5%D1%80%D0%B5%D0%BA&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110481",
+      "canonicalKey": "edition:wikisource:110481",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=1215422",
+      "title": "Жүректе қайрат болмаса",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=1215422",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 1215422. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%96%D2%AF%D1%80%D0%B5%D0%BA%D1%82%D0%B5+%D2%9B%D0%B0%D0%B9%D1%80%D0%B0%D1%82+%D0%B1%D0%BE%D0%BB%D0%BC%D0%B0%D1%81%D0%B0&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=1215422",
+          "sha256": "56ff34e475a8860f3eeb8925621a198e0dc92ff5c4662f8d2629698565cf6ccc",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110481-1215422-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 1215422,
+        "sourcePageId": 110481,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/b3f3582ac519fea16aacd61ecc8095d1edcc6c71a7a083c497a01445572e4a92.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110481-1215422-v1.txt",
+        "sourceTextSha256": "3c7ba2e71dbe0ed544cbb4562d5d4c8cc581f26757b4e4baeb2e9da2171d9e5d",
+        "sourceFirstLine": "Жүректе қайрат болмаса,",
+        "sourceLastLine": "Қайда барып оңайын?!",
+        "sourceLineCount": 20,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 5,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%96%D2%AF%D1%80%D0%B5%D0%BA%D1%82%D0%B5+%D2%9B%D0%B0%D0%B9%D1%80%D0%B0%D1%82+%D0%B1%D0%BE%D0%BB%D0%BC%D0%B0%D1%81%D0%B0&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110516",
+      "canonicalKey": "edition:wikisource:110516",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=1110357",
+      "title": "Сенбе жұртқа, тұрса да қанша мақтап",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=1110357",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 1110357. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%A1%D0%B5%D0%BD%D0%B1%D0%B5+%D0%B6%D2%B1%D1%80%D1%82%D2%9B%D0%B0%2C+%D1%82%D2%B1%D1%80%D1%81%D0%B0+%D0%B4%D0%B0+%D2%9B%D0%B0%D0%BD%D1%88%D0%B0+%D0%BC%D0%B0%D2%9B%D1%82%D0%B0%D0%BF&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=1110357",
+          "sha256": "501f00b7655dfac9e67d1008a4be5962dd993c87bee85ad501252690072c05b1",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110516-1110357-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 1110357,
+        "sourcePageId": 110516,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/f19f26d14875dce549626274b8f96ca229cd4f56259ff517c7ad55a0cd56c401.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110516-1110357-v1.txt",
+        "sourceTextSha256": "487bb9f77f3fe9d19d00761b5f3a92bbc53d7e38111ea8390e4c38a0b1f8a0cc",
+        "sourceFirstLine": "Сенбе жұртқа, тұрса да қанша мақтап,",
+        "sourceLastLine": "Сонан тапқан шын асыл, тастай көрме.",
+        "sourceLineCount": 12,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 3,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%A1%D0%B5%D0%BD%D0%B1%D0%B5+%D0%B6%D2%B1%D1%80%D1%82%D2%9B%D0%B0%2C+%D1%82%D2%B1%D1%80%D1%81%D0%B0+%D0%B4%D0%B0+%D2%9B%D0%B0%D0%BD%D1%88%D0%B0+%D0%BC%D0%B0%D2%9B%D1%82%D0%B0%D0%BF&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110511",
+      "canonicalKey": "edition:wikisource:110511",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=1032735",
+      "title": "Сабырсыз, арсыз, еріншек",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=1032735",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 1032735. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%A1%D0%B0%D0%B1%D1%8B%D1%80%D1%81%D1%8B%D0%B7%2C+%D0%B0%D1%80%D1%81%D1%8B%D0%B7%2C+%D0%B5%D1%80%D1%96%D0%BD%D1%88%D0%B5%D0%BA&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=1032735",
+          "sha256": "1ed0478bc58688da00950c6055016c0d3e5fdaca3d7444720760c2cf8dbf52f4",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110511-1032735-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 1032735,
+        "sourcePageId": 110511,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/bb1608c601f09f4b45457bb4964a3fceb520045e65444d354f72ccc2faa4b7be.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110511-1032735-v1.txt",
+        "sourceTextSha256": "d747ad0ba83a4bda5211216df720dabcadcd31580c4a74578eab271faf4eece0",
+        "sourceFirstLine": "Сабырсыз, арсыз, еріншек,",
+        "sourceLastLine": "Елдің жайы солайды.",
+        "sourceLineCount": 85,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 3,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%A1%D0%B0%D0%B1%D1%8B%D1%80%D1%81%D1%8B%D0%B7%2C+%D0%B0%D1%80%D1%81%D1%8B%D0%B7%2C+%D0%B5%D1%80%D1%96%D0%BD%D1%88%D0%B5%D0%BA&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110329",
+      "canonicalKey": "edition:wikisource:110329",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=372349",
+      "title": "Ата-анаға көз қуаныш",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=372349",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 372349. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%90%D1%82%D0%B0-%D0%B0%D0%BD%D0%B0%D2%93%D0%B0+%D0%BA%D3%A9%D0%B7+%D2%9B%D1%83%D0%B0%D0%BD%D1%8B%D1%88&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=372349",
+          "sha256": "99965ebeced38bddce7212bc8017b7b3ead74235094f65df5ded77696027e70e",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110329-372349-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 372349,
+        "sourcePageId": 110329,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/50e9cc088042520a17ead77b09f6f8e3ba86e55107f22aec0fa37e1b23f027b0.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110329-372349-v1.txt",
+        "sourceTextSha256": "8677a3e40f27389684380e3a86a09816abce51051fb6189d7450927dfa370c53",
+        "sourceFirstLine": "Ата-анаға көз қуаныш –",
+        "sourceLastLine": "Көңіліңде?",
+        "sourceLineCount": 42,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 6,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%90%D1%82%D0%B0-%D0%B0%D0%BD%D0%B0%D2%93%D0%B0+%D0%BA%D3%A9%D0%B7+%D2%9B%D1%83%D0%B0%D0%BD%D1%8B%D1%88&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110535",
+      "canonicalKey": "edition:wikisource:110535",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=972092",
+      "title": "Ғашықтың тілі тілсіз тіл",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=972092",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 972092. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D2%92%D0%B0%D1%88%D1%8B%D2%9B%D1%82%D1%8B%D2%A3+%D1%82%D1%96%D0%BB%D1%96+%D1%82%D1%96%D0%BB%D1%81%D1%96%D0%B7+%D1%82%D1%96%D0%BB&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=972092",
+          "sha256": "de0c72badd280c2ae3942bc1bd771cf10b874ab666749257ae1989d9b77c56fd",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110535-972092-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 972092,
+        "sourcePageId": 110535,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/75ad0fab789e84f58ab6e986d25715491c95682211757051966ec40027d1d5ba.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110535-972092-v1.txt",
+        "sourceTextSha256": "2c09ac486c6ac0d3f82dbf360c433ed75edbb8e62114b599f540285331bab511",
+        "sourceFirstLine": "Ғашықтың тілі - тілсіз тіл,",
+        "sourceLastLine": "Енді ішіме қонбайды.",
+        "sourceLineCount": 8,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 2,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D2%92%D0%B0%D1%88%D1%8B%D2%9B%D1%82%D1%8B%D2%A3+%D1%82%D1%96%D0%BB%D1%96+%D1%82%D1%96%D0%BB%D1%81%D1%96%D0%B7+%D1%82%D1%96%D0%BB&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110555",
+      "canonicalKey": "edition:wikisource:110555",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=372798",
+      "title": "Құлақтан кіріп, бойды алар",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=372798",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 372798. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D2%9A%D2%B1%D0%BB%D0%B0%D2%9B%D1%82%D0%B0%D0%BD+%D0%BA%D1%96%D1%80%D1%96%D0%BF%2C+%D0%B1%D0%BE%D0%B9%D0%B4%D1%8B+%D0%B0%D0%BB%D0%B0%D1%80&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=372798",
+          "sha256": "1e784fc990cd313a48d0884137ac240df0485e09a85aba8e21bff5ef5e3167cb",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110555-372798-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 372798,
+        "sourcePageId": 110555,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/d440e86207eb6914773d4f540444238a2447b03c1a4fae66534c205690242ddb.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110555-372798-v1.txt",
+        "sourceTextSha256": "50348f543fbbf10221af07e2887600ee7c1002f5e33bf5e423a71170e67f8c20",
+        "sourceFirstLine": "Құлақтан кіріп, бойды алар",
+        "sourceLastLine": "Мен ішпеген у бар ма?",
+        "sourceLineCount": 28,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 7,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D2%9A%D2%B1%D0%BB%D0%B0%D2%9B%D1%82%D0%B0%D0%BD+%D0%BA%D1%96%D1%80%D1%96%D0%BF%2C+%D0%B1%D0%BE%D0%B9%D0%B4%D1%8B+%D0%B0%D0%BB%D0%B0%D1%80&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110458",
+      "canonicalKey": "edition:wikisource:110458",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=372667",
+      "title": "Болыс болдым мінеки",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=372667",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 372667. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%91%D0%BE%D0%BB%D1%8B%D1%81+%D0%B1%D0%BE%D0%BB%D0%B4%D1%8B%D0%BC+%D0%BC%D1%96%D0%BD%D0%B5%D0%BA%D0%B8&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=372667",
+          "sha256": "c696a940d452146918e63d3fcf64a0a122277557d5817a98c5c9efd14dc6e77c",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110458-372667-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 372667,
+        "sourcePageId": 110458,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/0888e32800a35798760858eec8b796cfc80a2d362ca5f3a375ea7fce8b02d9cc.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110458-372667-v1.txt",
+        "sourceTextSha256": "59db60091375e8064392307cef86a04b0bcb8d003fb0ad606575c85b0a9e714c",
+        "sourceFirstLine": "Болыс болдым мінеки,",
+        "sourceLastLine": "Темір көзді сарайды.",
+        "sourceLineCount": 148,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 7,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%91%D0%BE%D0%BB%D1%8B%D1%81+%D0%B1%D0%BE%D0%BB%D0%B4%D1%8B%D0%BC+%D0%BC%D1%96%D0%BD%D0%B5%D0%BA%D0%B8&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110505",
+      "canonicalKey": "edition:wikisource:110505",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=1120955",
+      "title": "Ойға түстім, толғандым",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=1120955",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 1120955. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%9E%D0%B9%D2%93%D0%B0+%D1%82%D2%AF%D1%81%D1%82%D1%96%D0%BC%2C+%D1%82%D0%BE%D0%BB%D2%93%D0%B0%D0%BD%D0%B4%D1%8B%D0%BC&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=1120955",
+          "sha256": "cbd5ba9da9f9552c7136db56e07e178b53bc55188b792e7123633b6a17fd2e7b",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110505-1120955-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 1120955,
+        "sourcePageId": 110505,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/e7d7cd840156c0a3d8d1fe50780260cb9323fc1f40ad5c94b1ab2340e101644a.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110505-1120955-v1.txt",
+        "sourceTextSha256": "b33bd4f41445872ac2e2289018a1d3b55d54a67f0e4b2a23a1ca1e1343ec7493",
+        "sourceFirstLine": "Ойға түстім, толғандым,",
+        "sourceLastLine": "Деп жүріппін \"пысықпын\".",
+        "sourceLineCount": 32,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 3,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%9E%D0%B9%D2%93%D0%B0+%D1%82%D2%AF%D1%81%D1%82%D1%96%D0%BC%2C+%D1%82%D0%BE%D0%BB%D2%93%D0%B0%D0%BD%D0%B4%D1%8B%D0%BC&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110540",
+      "canonicalKey": "edition:wikisource:110540",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=1247372",
+      "title": "Қараша, желтоқсан мен сол бір-екі ай",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=1247372",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 1247372. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D2%9A%D0%B0%D1%80%D0%B0%D1%88%D0%B0%2C+%D0%B6%D0%B5%D0%BB%D1%82%D0%BE%D2%9B%D1%81%D0%B0%D0%BD+%D0%BC%D0%B5%D0%BD+%D1%81%D0%BE%D0%BB+%D0%B1%D1%96%D1%80-%D0%B5%D0%BA%D1%96+%D0%B0%D0%B9&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=1247372",
+          "sha256": "db655e618233ee05f645fb8ac107358f29cec2797aeb546a16fe5fd6d61845f0",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110540-1247372-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 1247372,
+        "sourcePageId": 110540,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/2bc97471fa69ab76ef85e863a689e85adbaac87f6e6b8d2de493faab990855d6.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110540-1247372-v1.txt",
+        "sourceTextSha256": "8411441f11ae5c937c2196a0543b0d1d1d7b96cbc97548a7979360930f787476",
+        "sourceFirstLine": "Қараша, желтоқсан мен сол бір-екі ай —",
+        "sourceLastLine": "Бір қыс сақта, тас болма сен де о құрлы.",
+        "sourceLineCount": 36,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 9,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D2%9A%D0%B0%D1%80%D0%B0%D1%88%D0%B0%2C+%D0%B6%D0%B5%D0%BB%D1%82%D0%BE%D2%9B%D1%81%D0%B0%D0%BD+%D0%BC%D0%B5%D0%BD+%D1%81%D0%BE%D0%BB+%D0%B1%D1%96%D1%80-%D0%B5%D0%BA%D1%96+%D0%B0%D0%B9&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110323",
+      "canonicalKey": "edition:wikisource:110323",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=923625",
+      "title": "Адамның кейбір кездері",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=923625",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 923625. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%90%D0%B4%D0%B0%D0%BC%D0%BD%D1%8B%D2%A3+%D0%BA%D0%B5%D0%B9%D0%B1%D1%96%D1%80+%D0%BA%D0%B5%D0%B7%D0%B4%D0%B5%D1%80%D1%96&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=923625",
+          "sha256": "7c32014e472668b6feee8574a7e595462015bd5a35588e0293e8223797f0bfb1",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110323-923625-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 923625,
+        "sourcePageId": 110323,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/f9d93041330d9d9a1d6ddcc57fae8f6522e0e4eaeff8e8aa227c57bb7d414fc8.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110323-923625-v1.txt",
+        "sourceTextSha256": "7be1477d9c936905d3c8acb8d333b1133786b1385063e072d17ea09ae0b9a19c",
+        "sourceFirstLine": "Адамның кейбір кездері",
+        "sourceLastLine": "Жек көрсеңдер, өзің біл.",
+        "sourceLineCount": 28,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 7,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%90%D0%B4%D0%B0%D0%BC%D0%BD%D1%8B%D2%A3+%D0%BA%D0%B5%D0%B9%D0%B1%D1%96%D1%80+%D0%BA%D0%B5%D0%B7%D0%B4%D0%B5%D1%80%D1%96&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110498",
+      "canonicalKey": "edition:wikisource:110498",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=372724",
+      "title": "Малға достың мұңы жоқ малдан басқа",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=372724",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 372724. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%9C%D0%B0%D0%BB%D2%93%D0%B0+%D0%B4%D0%BE%D1%81%D1%82%D1%8B%D2%A3+%D0%BC%D2%B1%D2%A3%D1%8B+%D0%B6%D0%BE%D2%9B+%D0%BC%D0%B0%D0%BB%D0%B4%D0%B0%D0%BD+%D0%B1%D0%B0%D1%81%D2%9B%D0%B0&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=372724",
+          "sha256": "7d4c2b6b113807233305b789ba0e4db1f297a5f1a137b7d47abc91adc51cf01b",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110498-372724-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 372724,
+        "sourcePageId": 110498,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/420ba52ffab5bef2415079c7f9daf9e8a79e9e4677c4b0b1080bcb25bdaffc63.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110498-372724-v1.txt",
+        "sourceTextSha256": "4a1175829e281bb91dc29c4b6a4dc8f3c5b3795bb4c3099e3a733ba2960d60a5",
+        "sourceFirstLine": "Малға достың мұңы жоқ малдан басқа,",
+        "sourceLastLine": "Ыстық қайрат, нұрлы ақыл, жылы жүрек.",
+        "sourceLineCount": 16,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 4,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%9C%D0%B0%D0%BB%D2%93%D0%B0+%D0%B4%D0%BE%D1%81%D1%82%D1%8B%D2%A3+%D0%BC%D2%B1%D2%A3%D1%8B+%D0%B6%D0%BE%D2%9B+%D0%BC%D0%B0%D0%BB%D0%B4%D0%B0%D0%BD+%D0%B1%D0%B0%D1%81%D2%9B%D0%B0&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110549",
+      "canonicalKey": "edition:wikisource:110549",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=372788",
+      "title": "Қуанбаңдар жастыққа",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=372788",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 372788. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D2%9A%D1%83%D0%B0%D0%BD%D0%B1%D0%B0%D2%A3%D0%B4%D0%B0%D1%80+%D0%B6%D0%B0%D1%81%D1%82%D1%8B%D2%9B%D2%9B%D0%B0&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=372788",
+          "sha256": "6c6a845abd6019acbc8d13bcbf6840e5b0fc13f2db4069f795994ea9877b7e57",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110549-372788-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 372788,
+        "sourcePageId": 110549,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/1c8ab1d21f82cd60e975b8fce183edac83820543eddba7d09a9f065247814370.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110549-372788-v1.txt",
+        "sourceTextSha256": "794e46b607455004ace178695e9a03d6b010fc8f9bb0d120de5a1573cd9d2ab1",
+        "sourceFirstLine": "Қуанбаңдар жастыққа,",
+        "sourceLastLine": "Жалаң-жүлаң, тақ-тұққа?",
+        "sourceLineCount": 20,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 1,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D2%9A%D1%83%D0%B0%D0%BD%D0%B1%D0%B0%D2%A3%D0%B4%D0%B0%D1%80+%D0%B6%D0%B0%D1%81%D1%82%D1%8B%D2%9B%D2%9B%D0%B0&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110478",
+      "canonicalKey": "edition:wikisource:110478",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=372694",
+      "title": "Жүрегім менің қырық жамау",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=372694",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 372694. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%96%D2%AF%D1%80%D0%B5%D0%B3%D1%96%D0%BC+%D0%BC%D0%B5%D0%BD%D1%96%D2%A3+%D2%9B%D1%8B%D1%80%D1%8B%D2%9B+%D0%B6%D0%B0%D0%BC%D0%B0%D1%83&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=372694",
+          "sha256": "14a5505708905c0a0a3bf85aac40dc36fd255e00036b0ee2d54ae253887b4cf0",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110478-372694-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 372694,
+        "sourcePageId": 110478,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/9662dc71d4526f86a28c660583b99d9c3a526fef84efc97fe771487ea91a566a.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110478-372694-v1.txt",
+        "sourceTextSha256": "7178648409808e2b5f9f9a02ccd0231b1b36f1ad8174fb467d82d0b30baa9cc4",
+        "sourceFirstLine": "Жүрегім менің қырық жамау",
+        "sourceLastLine": "Қам көңілдің тынбаған.",
+        "sourceLineCount": 16,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 4,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%96%D2%AF%D1%80%D0%B5%D0%B3%D1%96%D0%BC+%D0%BC%D0%B5%D0%BD%D1%96%D2%A3+%D2%9B%D1%8B%D1%80%D1%8B%D2%9B+%D0%B6%D0%B0%D0%BC%D0%B0%D1%83&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110453",
+      "canonicalKey": "edition:wikisource:110453",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=372662",
+      "title": "Бай сейілді",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=372662",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 372662. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%91%D0%B0%D0%B9+%D1%81%D0%B5%D0%B9%D1%96%D0%BB%D0%B4%D1%96&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=372662",
+          "sha256": "527d3ed4076225946fd16006691fcf3e3b3783c53919e235af2c5fb9572790be",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110453-372662-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 372662,
+        "sourcePageId": 110453,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/6bfe3aeb2fb0ba067e6a7ead13a6399e2c8cb6a4e51ebce263af85a75ee576a9.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110453-372662-v1.txt",
+        "sourceTextSha256": "539dc0e0ea7851650ee2f1d9bb0975f26fb9717cbcb87de56880440291058c5f",
+        "sourceFirstLine": "Бай сейілді,",
+        "sourceLastLine": "Осы жұрт па тапқаның?",
+        "sourceLineCount": 54,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 9,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%91%D0%B0%D0%B9+%D1%81%D0%B5%D0%B9%D1%96%D0%BB%D0%B4%D1%96&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    },
+    {
+      "externalId": "ws-110522",
+      "canonicalKey": "edition:wikisource:110522",
+      "sourceUrl": "https://wikisource.org/w/index.php?oldid=372748",
+      "title": "Тоты құс түсті көбелек",
+      "authors": [
+        {
+          "name": "Абай Құнанбайұлы",
+          "deathYear": 1904
+        }
+      ],
+      "languageCode": "kk",
+      "publicationYear": null,
+      "description": "Дербес өлеңнің толық қазақша мәтіні. Wikisource нұсқасынан жолдары мен шумақтары сақталып EPUB пішіміне түрлендірілді.",
+      "subjects": [
+        "Қазақ әдебиеті",
+        "Поэзия"
+      ],
+      "genres": [
+        {
+          "slug": "kazakh-literature",
+          "name": "Қазақ әдебиеті",
+          "nameRu": "Казахская литература",
+          "nameEn": "Kazakh literature"
+        },
+        {
+          "slug": "kazakh-classics",
+          "name": "Қазақ классикасы",
+          "nameRu": "Казахская классика",
+          "nameEn": "Kazakh classics"
+        },
+        {
+          "slug": "poetry",
+          "name": "Поэзия",
+          "nameRu": "Поэзия",
+          "nameEn": "Poetry"
+        }
+      ],
+      "rights": {
+        "status": "AUTHORIZED",
+        "license": "CC BY-SA 4.0 for Wikisource transcription; underlying original work public domain in Kazakhstan (life + 70).",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "jurisdiction": "Kazakhstan; CC BY-SA reuse; no worldwide public-domain assertion",
+        "evidenceUrl": "https://wikisource.org/w/index.php?oldid=372748",
+        "checkedAt": "2026-11-15T00:00:00Z",
+        "notes": "Author died 1904; ordinary life+70 term expired. Legal reference: https://www.wipo.int/wipolex/en/legislation/details/22603. Source revision 372748. Author attribution and Wikisource contributors/history https://wikisource.org/w/index.php?title=%D0%A2%D0%BE%D1%82%D1%8B+%D2%9B%D2%B1%D1%81+%D1%82%D2%AF%D1%81%D1%82%D1%96+%D0%BA%D3%A9%D0%B1%D0%B5%D0%BB%D0%B5%D0%BA&action=history. License https://creativecommons.org/licenses/by-sa/4.0/; terms https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use. Faithful format adaptation with notice, no abridgment/translation/new literary text. No modern commentary or images copied. Complete independent poem, not an entire novel or collection."
+      },
+      "files": [
+        {
+          "format": "EPUB",
+          "url": "https://wikisource.org/w/index.php?oldid=372748",
+          "sha256": "fd37fabfc86cc08e2afbb603d053cbfea96d12883391c707af158bfefe088975",
+          "mimeType": "application/epub+zip",
+          "contentFile": "kazakh-wikisource/ws-110522-372748-v1.epub"
+        }
+      ],
+      "rawMetadata": {
+        "sourceRevisionId": 372748,
+        "sourcePageId": 110522,
+        "workType": "poem",
+        "sourceApiFile": ".local/import-cache/kazakh-wikisource/d97d1171ac0216c949eb37113f04ba7383a3f62055e8a0b3da4c5a89b3ddc6ff.json",
+        "sourceTextFile": "data/sources/files/kazakh-wikisource/ws-110522-372748-v1.txt",
+        "sourceTextSha256": "1a8bb7402b1d6f7f4b6546b10993213fd78c52b1b005c8f7a54a496e5d3a23a9",
+        "sourceFirstLine": "Тоты құс түсті көбелек",
+        "sourceLastLine": "Замана оны илемек.",
+        "sourceLineCount": 12,
+        "sourcePoemBlocks": 1,
+        "sourceStanzaCount": 3,
+        "originalFormat": "MediaWiki poem/plain text",
+        "derivedFormat": "EPUB",
+        "contributorHistoryUrl": "https://wikisource.org/w/index.php?title=%D0%A2%D0%BE%D1%82%D1%8B+%D2%9B%D2%B1%D1%81+%D1%82%D2%AF%D1%81%D1%82%D1%96+%D0%BA%D3%A9%D0%B1%D0%B5%D0%BB%D0%B5%D0%BA&action=history",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "adaptation": "Format conversion only; original complete text, line/stanza boundaries preserved."
+      }
+    }
+  ]
+}
